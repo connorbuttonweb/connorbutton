@@ -2,7 +2,7 @@
  "meta": {
   "base_currency": "CAD",
   "first_snapshot": "2026-05-14",
-  "generated_at": "2026-12-03T01:16:00.415Z",
+  "generated_at": "2026-12-03T01:32:16.480Z",
   "as_of": "2026-12-02",
   "price_source": "yahoo via market-proxy",
   "approximated": [
@@ -6839,7 +6839,7 @@
      "qty": 44,
      "currency": "USD",
      "multiplier": 1,
-     "last_price": 16.16
+     "last_price": 16.34
     },
     "NXE15JAN27C13.50.MX": {
      "qty": 17,
@@ -6961,7 +6961,7 @@
   },
   {
    "date": "2026-05-25",
-   "value": 11534.85,
+   "value": 11534.86,
    "net_flow": 0
   },
   {
@@ -7076,7 +7076,7 @@
   },
   {
    "date": "2026-06-25",
-   "value": 29019.53,
+   "value": 29019.52,
    "net_flow": 0
   },
   {
@@ -7673,7 +7673,7 @@
   },
   {
    "date": "2026-05-29",
-   "level": 184.8264
+   "level": 184.8263
   },
   {
    "date": "2026-06-01",

@@ -1,6 +1,6 @@
 {
  "meta": {
-  "generated_at": "2026-12-03T01:15:59.461Z",
+  "generated_at": "2026-12-03T01:32:15.771Z",
   "as_of": "2026-12-02",
   "base_currency": "CAD",
   "fx": {
@@ -85,10 +85,10 @@
    "currency": "USD",
    "quantity": 44,
    "avg_cost": 18.1688,
-   "price": 16.16,
-   "prev_close": 15.68,
-   "market_value": 711.04,
-   "open_pnl": -88.39,
+   "price": 16.34,
+   "prev_close": 15.86,
+   "market_value": 718.96,
+   "open_pnl": -80.47,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -23181,7 +23181,7 @@
    },
    {
     "date": "2026-12-02",
-    "value": 25755.2,
+    "value": 25766.51,
     "net_flow": 0
    }
   ],
