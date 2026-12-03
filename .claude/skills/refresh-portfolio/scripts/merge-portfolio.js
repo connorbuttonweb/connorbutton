@@ -67,7 +67,7 @@ const FUND_MER = {
   'CHAT': 0.0075
 };
 
-const OPTION_RE = /^[A-Z.]+\d{2}[A-Z]{3}\d{2}[CP][\d.]+$/;
+const OPTION_RE = /^[A-Z.]+\d{2}[A-Z]{3}\d{2}[CP][\d.]+(\.[A-Z]+)?$/;
 const SECRET_RE = /\b\d{7,}\b/;                       // account numbers
 const UUID_RE = /\b[0-9a-fA-F]{8}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{4}-[0-9a-fA-F]{12}\b/;
 
