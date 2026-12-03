@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-03T01:32:15.771Z",
-  "as_of": "2026-12-02",
+  "generated_at": "2026-12-03T22:44:24.076Z",
+  "as_of": "2026-12-03",
   "base_currency": "CAD",
   "fx": {
-   "USDCAD": 1.4277
+   "USDCAD": 1.4239
   },
   "inception_date": "2026-05-14",
   "risk_free_rate": 0.029,
@@ -12,7 +12,7 @@
   "notes": "Positions, balances and transactions pulled from Questrade. Account numbers are deliberately not stored. The two self-directed accounts are combined; the custom-indexing account is excluded."
  },
  "profile": {
-  "blended_mer": 0.0033,
+  "blended_mer": 0.0036,
   "distribution_yield": 0,
   "holdings_count": 7,
   "etf_count": 1,
@@ -23,9 +23,9 @@
    "id": "main",
    "type": "Registered",
    "label": "Connor's Account",
-   "cash": 4438.75,
+   "cash": 2026.13,
    "currency": "CAD",
-   "buying_power": 2438.23
+   "buying_power": 25.62
   }
  ],
  "positions": [
@@ -37,10 +37,10 @@
    "currency": "CAD",
    "quantity": 240,
    "avg_cost": 32.6677,
-   "price": 32.13,
-   "prev_close": 31.89,
-   "market_value": 7711.2,
-   "open_pnl": -129.04,
+   "price": 32.23,
+   "prev_close": 32.13,
+   "market_value": 7735.2,
+   "open_pnl": -105.04,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -53,10 +53,10 @@
    "currency": "CAD",
    "quantity": 600,
    "avg_cost": 12.5967,
-   "price": 10.91,
-   "prev_close": 10.89,
-   "market_value": 6546,
-   "open_pnl": -1012,
+   "price": 10.92,
+   "prev_close": 10.91,
+   "market_value": 6552,
+   "open_pnl": -1006,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -69,10 +69,10 @@
    "currency": "CAD",
    "quantity": 300,
    "avg_cost": 22.4277,
-   "price": 20.14,
-   "prev_close": 19.81,
-   "market_value": 6042,
-   "open_pnl": -686.31,
+   "price": 20.85,
+   "prev_close": 20.14,
+   "market_value": 6255,
+   "open_pnl": -473.31,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -85,10 +85,10 @@
    "currency": "USD",
    "quantity": 44,
    "avg_cost": 18.1688,
-   "price": 16.34,
-   "prev_close": 15.86,
-   "market_value": 718.96,
-   "open_pnl": -80.47,
+   "price": 16.66,
+   "prev_close": 16.62,
+   "market_value": 733.04,
+   "open_pnl": -66.39,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -18048,6 +18048,18 @@
  },
  "activities": [
   {
+   "uid": "t_352f2d61ac",
+   "date": "2026-12-02",
+   "type": "Trade",
+   "account_id": "main",
+   "symbol": "FINN.TO",
+   "description": "FIDELITY GLOBAL INNOVATORS ETF SER L UNIT WE ACTED AS AGENT AVG PRICE - ASK US FOR DETAILS",
+   "amount": 2412.5,
+   "currency": "CAD",
+   "quantity": -75,
+   "price": 32.1667
+  },
+  {
    "uid": "t_1c718e2ca0",
    "date": "2026-11-26",
    "type": "Trade",
@@ -23182,6 +23194,11 @@
    {
     "date": "2026-12-02",
     "value": 25766.51,
+    "net_flow": 0
+   },
+   {
+    "date": "2026-12-03",
+    "value": 23614.21,
     "net_flow": 0
    }
   ],

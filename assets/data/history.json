@@ -2,7 +2,7 @@
  "meta": {
   "base_currency": "CAD",
   "first_snapshot": "2026-05-14",
-  "generated_at": "2026-12-03T22:06:12.299Z",
+  "generated_at": "2026-12-03T22:44:28.708Z",
   "as_of": "2026-12-03",
   "price_source": "yahoo via market-proxy",
   "approximated": [
@@ -6860,6 +6860,54 @@
      "last_price": 0.51
     }
    }
+  },
+  {
+   "date": "2026-12-03",
+   "cash": 2026.13,
+   "positions": {
+    "FINN.TO": {
+     "qty": 240,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 32.23
+    },
+    "NXE.TO": {
+     "qty": 600,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 10.92
+    },
+    "ARIS.TO": {
+     "qty": 300,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 20.85
+    },
+    "IREN": {
+     "qty": 44,
+     "currency": "USD",
+     "multiplier": 1,
+     "last_price": 16.66
+    },
+    "NXE15JAN27C13.50.MX": {
+     "qty": 17,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.12
+    },
+    "NXE15JAN27C14.50.MX": {
+     "qty": 3,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.36
+    },
+    "NXE15JAN27P10.00.MX": {
+     "qty": -2,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.51
+    }
+   }
   }
  ],
  "flows": [
@@ -6961,7 +7009,7 @@
   },
   {
    "date": "2026-05-25",
-   "value": 11534.85,
+   "value": 11534.86,
    "net_flow": 0
   },
   {
@@ -7631,7 +7679,7 @@
   },
   {
    "date": "2026-12-03",
-   "value": 26005.99,
+   "value": 23593.37,
    "net_flow": 0
   }
  ],
