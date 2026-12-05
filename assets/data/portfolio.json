@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-03T22:44:24.076Z",
-  "as_of": "2026-12-03",
+  "generated_at": "2026-12-05T22:54:00.728Z",
+  "as_of": "2026-12-04",
   "base_currency": "CAD",
   "fx": {
-   "USDCAD": 1.4239
+   "USDCAD": 1.4269
   },
   "inception_date": "2026-05-14",
   "risk_free_rate": 0.029,
@@ -23,9 +23,9 @@
    "id": "main",
    "type": "Registered",
    "label": "Connor's Account",
-   "cash": 2026.13,
+   "cash": 2026.19,
    "currency": "CAD",
-   "buying_power": 25.62
+   "buying_power": 25.67
   }
  ],
  "positions": [
@@ -37,26 +37,10 @@
    "currency": "CAD",
    "quantity": 240,
    "avg_cost": 32.6677,
-   "price": 32.23,
-   "prev_close": 32.13,
-   "market_value": 7735.2,
-   "open_pnl": -105.04,
-   "sector": null,
-   "geography": null,
-   "market_cap_bucket": null
-  },
-  {
-   "symbol": "NXE.TO",
-   "name": "NXE.TO",
-   "account_id": "main",
-   "asset_type": "Stock",
-   "currency": "CAD",
-   "quantity": 600,
-   "avg_cost": 12.5967,
-   "price": 10.92,
-   "prev_close": 10.91,
-   "market_value": 6552,
-   "open_pnl": -1006,
+   "price": 32.13,
+   "prev_close": 32.23,
+   "market_value": 7711.2,
+   "open_pnl": -129.04,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -69,10 +53,26 @@
    "currency": "CAD",
    "quantity": 300,
    "avg_cost": 22.4277,
-   "price": 20.85,
-   "prev_close": 20.14,
-   "market_value": 6255,
-   "open_pnl": -473.31,
+   "price": 21.06,
+   "prev_close": 20.85,
+   "market_value": 6318,
+   "open_pnl": -410.31,
+   "sector": null,
+   "geography": null,
+   "market_cap_bucket": null
+  },
+  {
+   "symbol": "NXE.TO",
+   "name": "NXE.TO",
+   "account_id": "main",
+   "asset_type": "Stock",
+   "currency": "CAD",
+   "quantity": 600,
+   "avg_cost": 12.5967,
+   "price": 10.51,
+   "prev_close": 10.92,
+   "market_value": 6306,
+   "open_pnl": -1252,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -85,10 +85,10 @@
    "currency": "USD",
    "quantity": 44,
    "avg_cost": 18.1688,
-   "price": 16.66,
-   "prev_close": 16.62,
-   "market_value": 733.04,
-   "open_pnl": -66.39,
+   "price": 14.2,
+   "prev_close": 16.02,
+   "market_value": 624.8,
+   "open_pnl": -174.63,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -18048,6 +18048,18 @@
  },
  "activities": [
   {
+   "uid": "t_478f3bac7e",
+   "date": "2026-12-03",
+   "type": "Withdrawal",
+   "account_id": "main",
+   "symbol": null,
+   "description": "Deregistration",
+   "amount": -2412.55,
+   "currency": "CAD",
+   "quantity": 0,
+   "price": 0
+  },
+  {
    "uid": "t_352f2d61ac",
    "date": "2026-12-02",
    "type": "Trade",
@@ -23199,6 +23211,11 @@
    {
     "date": "2026-12-03",
     "value": 23614.21,
+    "net_flow": -2412.55
+   },
+   {
+    "date": "2026-12-04",
+    "value": 23255.02,
     "net_flow": 0
    }
   ],

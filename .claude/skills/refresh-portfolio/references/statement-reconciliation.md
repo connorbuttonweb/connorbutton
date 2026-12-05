@@ -70,6 +70,28 @@ changed no script. `history.flows` is re-derived from the activity feed on every
 untouched. A constant in `rebuild-history.js` cannot be rewritten by a pipeline
 run. Do not move these into a data file.
 
+## Late-posting flows
+
+Questrade can post a withdrawal or deposit *after* the daily pull for its date
+has already run. The **2026-12-03 deregistration of $2,412.55** (funded by the
+12-02 FINN.TO sale) was missing from the 12-03 pull, so that day's value fell by
+the withdrawal with `net_flow: 0` and the chart showed a fake −8.4% day. It
+appeared in the 12-04 pull — which then failed to merge on an over-strict FX
+cross-check (a $7.99 USD balance's cent rounding exceeded the 0.001 tolerance).
+
+Both are fixed in `merge-portfolio.js`:
+
+- the FX check now allows for each account's rounding error (`0.001 + 0.01 / usd`)
+  against a USD-weighted rate;
+- a flow first seen in a pull but dated on or before the last stored snapshot is
+  added to the first stored `history.portfolio` point on or after its date, and
+  reported as `late flows` in the merge output.
+
+`history.json` needs nothing extra: `--snapshot` re-derives `flows` from the full
+activity list, so a late flow lands there automatically once merged. If a dip on
+the chart lines up with a cash drop in `history.snapshots[].cash`, look for a
+late-posted flow before suspecting prices.
+
 ## OUTSTANDING: option marks across the backfilled period
 
 **Not yet corrected.** Needs the **July 2026 statements for both accounts**.

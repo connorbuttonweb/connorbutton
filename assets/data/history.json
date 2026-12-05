@@ -2,7 +2,7 @@
  "meta": {
   "base_currency": "CAD",
   "first_snapshot": "2026-05-14",
-  "generated_at": "2026-12-05T04:21:46.939Z",
+  "generated_at": "2026-12-05T22:54:01.490Z",
   "as_of": "2026-12-04",
   "price_source": "yahoo via market-proxy",
   "approximated": [
@@ -6908,6 +6908,54 @@
      "last_price": 0.51
     }
    }
+  },
+  {
+   "date": "2026-12-04",
+   "cash": 2026.19,
+   "positions": {
+    "FINN.TO": {
+     "qty": 240,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 32.13
+    },
+    "ARIS.TO": {
+     "qty": 300,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 21.06
+    },
+    "NXE.TO": {
+     "qty": 600,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 10.51
+    },
+    "IREN": {
+     "qty": 44,
+     "currency": "USD",
+     "multiplier": 1,
+     "last_price": 14.2
+    },
+    "NXE15JAN27C13.50.MX": {
+     "qty": 17,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.12
+    },
+    "NXE15JAN27C14.50.MX": {
+     "qty": 3,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.36
+    },
+    "NXE15JAN27P10.00.MX": {
+     "qty": -2,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.51
+    }
+   }
   }
  ],
  "flows": [
@@ -6974,6 +7022,10 @@
   {
    "date": "2026-10-19",
    "amount": -4307.86
+  },
+  {
+   "date": "2026-12-03",
+   "amount": -2412.55
   }
  ],
  "daily": [
@@ -7009,7 +7061,7 @@
   },
   {
    "date": "2026-05-25",
-   "value": 11534.86,
+   "value": 11534.85,
    "net_flow": 0
   },
   {
@@ -7414,7 +7466,7 @@
   },
   {
    "date": "2026-09-18",
-   "value": 32367.75,
+   "value": 32367.74,
    "net_flow": 0
   },
   {
@@ -7680,11 +7732,11 @@
   {
    "date": "2026-12-03",
    "value": 23591.15,
-   "net_flow": 0
+   "net_flow": -2412.55
   },
   {
    "date": "2026-12-04",
-   "value": 23275.19,
+   "value": 23296.85,
    "net_flow": 0
   }
  ],
@@ -8825,7 +8877,7 @@
   },
   {
    "date": "2026-12-04",
-   "value": 21246.96
+   "value": 21268.56
   }
  ],
  "in_kind": [

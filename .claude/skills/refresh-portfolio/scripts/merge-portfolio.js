@@ -163,27 +163,38 @@ function balancesOf(a) {
   return (a && a.balances && a.balances.balances) || (a && a.balances) || {};
 }
 
+/* The figures are rounded to the cent, so (comb - cad) carries up to ±$0.01 of
+   rounding and an account's implied rate is only good to about ±0.01 / usd. A
+   fixed 0.001 tolerance therefore failed on a tiny USD balance: on 2026-12-04 an
+   account holding $7.99 USD implied 1.42804 against 1.42688 for one holding
+   $633.97, the merge died, and a $2,412.55 withdrawal sat unmerged. Each account
+   is now checked against the USD-weighted rate within 0.001 plus its own
+   rounding error. A genuine parse error is off by whole percents, not this. */
 function deriveFx(accounts) {
-  const rates = [];
+  const legs = [];
   accounts.forEach(a => {
     const eq = balancesOf(a).totalEquity || null;
     if (!eq) return;
     const cad = parseMoney(eq.cad);
     const usd = parseMoney(eq.usd);
     const comb = parseMoney(eq.combinedCad);
-    if (usd > 0.01) rates.push((comb - cad) / usd);
+    if (usd > 0.01) legs.push({ usd: usd, conv: comb - cad });
   });
-  if (!rates.length) {
+  if (!legs.length) {
     if (snap.fx && snap.fx.USDCAD) return snap.fx.USDCAD;
     die('could not derive USDCAD: no account reported a USD equity balance, and the ' +
       'snapshot carries no fx fallback.');
   }
-  const lo = Math.min.apply(null, rates), hi = Math.max.apply(null, rates);
-  if (hi - lo > 0.001) {
-    die('accounts disagree on the implied USDCAD rate (' + lo.toFixed(5) + ' vs ' +
-      hi.toFixed(5) + '). The balance figures are probably being parsed wrong.');
-  }
-  return r4(rates.reduce((a, b) => a + b, 0) / rates.length);
+  const rate = legs.reduce((s, l) => s + l.conv, 0) / legs.reduce((s, l) => s + l.usd, 0);
+  legs.forEach(l => {
+    const r = l.conv / l.usd;
+    if (Math.abs(r - rate) > 0.001 + 0.01 / l.usd) {
+      die('accounts disagree on the implied USDCAD rate (' + r.toFixed(5) + ' on $' +
+        l.usd.toFixed(2) + ' USD vs weighted ' + rate.toFixed(5) + '). The balance ' +
+        'figures are probably being parsed wrong.');
+    }
+  });
+  return r4(rate);
 }
 
 const accountsIn = snap.accounts || [];
@@ -356,6 +367,7 @@ const slots = new Map();                       // composite hash -> [map keys, i
 });
 
 let added = 0;
+const newFlows = [];                           // flow rows first seen in this pull
 const seenIncoming = new Map();
 (snap.activities || []).forEach(raw => {
   const a = normalizeActivity(raw);
@@ -387,6 +399,7 @@ const seenIncoming = new Map();
   }
 
   added++;
+  if (FLOW_TYPES.has(a.type)) newFlows.push(a);
   arr.push(a.uid);
   slots.set(comp, arr);
   merged.set(a.uid, a);
@@ -418,6 +431,27 @@ const sameDay = history.findIndex(h => h.date === AS_OF);
 if (sameDay >= 0) history[sameDay] = todayPoint;   // re-running today corrects, not duplicates
 else history.push(todayPoint);
 history.sort((a, b) => (a.date < b.date ? -1 : 1));
+
+/* A flow the brokerage posts AFTER the pull for its date has run is otherwise
+   lost: that day's point was written with net_flow 0, and the loop above only
+   counts activity dated after the last snapshot. The 2026-12-03 deregistration
+   (-$2,412.55) did exactly this -- absent from the 12-03 pull, present in the
+   12-04 one -- and read as a -8% day. So any flow first seen in THIS pull and
+   dated at or before the last stored snapshot is added to the first stored
+   point on or after its date. Only newly-added rows qualify, so re-running a
+   pull cannot apply the same flow twice. */
+const lateFlows = [];
+if (lastSnapshot) {
+  newFlows.forEach(a => {
+    if (a.date > lastSnapshot.date) return;
+    const i = history.findIndex(h => h.date >= a.date && h.date !== AS_OF);
+    if (i < 0) return;
+    const cad = a.currency === 'USD' ? a.amount * USDCAD : a.amount;
+    if (!cad) return;
+    history[i] = Object.assign({}, history[i], { net_flow: r2((history[i].net_flow || 0) + cad) });
+    lateFlows.push(a.date + ' ' + a.type + ' $' + cad.toFixed(2) + ' -> ' + history[i].date + ' point');
+  });
+}
 
 if (history.length < prevHistory.length) {
   die('internal error: history shrank from ' + prevHistory.length + ' to ' + history.length);
@@ -535,6 +569,7 @@ const lines = [
   (opened.length ? '   opened: ' + opened.join(', ') : '') +
   (closed.length ? '   closed: ' + closed.join(', ') : ''),
   'activities       ' + activities.length + '   (+' + added + ' new)',
+  'late flows       ' + (lateFlows.length ? lateFlows.join('; ') : 'none'),
   'net flow         $' + netFlow.toFixed(2) + ' since ' + (lastSnapshot ? lastSnapshot.date : 'inception'),
   'history          ' + prevHistory.length + ' -> ' + history.length + ' snapshots',
   'etfs preserved   ' + Object.keys(out.etfs).length + ' fund(s)',
