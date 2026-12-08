@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-07T22:43:13.146Z",
-  "as_of": "2026-12-07",
+  "generated_at": "2026-12-08T22:43:05.646Z",
+  "as_of": "2026-12-08",
   "base_currency": "CAD",
   "fx": {
-   "USDCAD": 1.4233
+   "USDCAD": 1.425
   },
   "inception_date": "2026-05-14",
   "risk_free_rate": 0.029,
@@ -12,7 +12,7 @@
   "notes": "Positions, balances and transactions pulled from Questrade. Account numbers are deliberately not stored. The two self-directed accounts are combined; the custom-indexing account is excluded."
  },
  "profile": {
-  "blended_mer": 0.0036,
+  "blended_mer": 0.0037,
   "distribution_yield": 0,
   "holdings_count": 7,
   "etf_count": 1,
@@ -23,9 +23,9 @@
    "id": "main",
    "type": "Registered",
    "label": "Connor's Account",
-   "cash": 2026.13,
+   "cash": 2026.18,
    "currency": "CAD",
-   "buying_power": 25.61
+   "buying_power": 25.66
   }
  ],
  "positions": [
@@ -37,26 +37,10 @@
    "currency": "CAD",
    "quantity": 240,
    "avg_cost": 32.6677,
-   "price": 31.9,
-   "prev_close": 32.13,
-   "market_value": 7656,
-   "open_pnl": -184.24,
-   "sector": null,
-   "geography": null,
-   "market_cap_bucket": null
-  },
-  {
-   "symbol": "ARIS.TO",
-   "name": "ARIS.TO",
-   "account_id": "main",
-   "asset_type": "Stock",
-   "currency": "CAD",
-   "quantity": 300,
-   "avg_cost": 22.4277,
-   "price": 21,
-   "prev_close": 21.06,
-   "market_value": 6300,
-   "open_pnl": -428.31,
+   "price": 32.32,
+   "prev_close": 31.9,
+   "market_value": 7756.8,
+   "open_pnl": -83.44,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -69,10 +53,26 @@
    "currency": "CAD",
    "quantity": 600,
    "avg_cost": 12.5967,
-   "price": 10.31,
-   "prev_close": 10.51,
-   "market_value": 6186,
-   "open_pnl": -1372,
+   "price": 10.56,
+   "prev_close": 10.31,
+   "market_value": 6336,
+   "open_pnl": -1222,
+   "sector": null,
+   "geography": null,
+   "market_cap_bucket": null
+  },
+  {
+   "symbol": "ARIS.TO",
+   "name": "ARIS.TO",
+   "account_id": "main",
+   "asset_type": "Stock",
+   "currency": "CAD",
+   "quantity": 300,
+   "avg_cost": 22.4277,
+   "price": 20.68,
+   "prev_close": 21,
+   "market_value": 6204,
+   "open_pnl": -524.31,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -85,10 +85,10 @@
    "currency": "USD",
    "quantity": 44,
    "avg_cost": 18.1688,
-   "price": 13.43,
-   "prev_close": 14.64,
-   "market_value": 590.92,
-   "open_pnl": -208.51,
+   "price": 13.33,
+   "prev_close": 13.25,
+   "market_value": 586.52,
+   "open_pnl": -212.91,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -18048,6 +18048,18 @@
  },
  "activities": [
   {
+   "uid": "t_36a7b86020",
+   "date": "2026-12-07",
+   "type": "Other",
+   "account_id": "main",
+   "symbol": null,
+   "description": "Securities lending int payment as of November Symbol-NXE",
+   "amount": 0.02,
+   "currency": "CAD",
+   "quantity": 0,
+   "price": 0
+  },
+  {
    "uid": "t_478f3bac7e",
    "date": "2026-12-03",
    "type": "Withdrawal",
@@ -23221,6 +23233,11 @@
    {
     "date": "2026-12-07",
     "value": 23011.29,
+    "net_flow": 0
+   },
+   {
+    "date": "2026-12-08",
+    "value": 23160.87,
     "net_flow": 0
    }
   ],
