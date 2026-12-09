@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-08T22:43:05.646Z",
-  "as_of": "2026-12-08",
+  "generated_at": "2026-12-09T22:45:15.480Z",
+  "as_of": "2026-12-09",
   "base_currency": "CAD",
   "fx": {
-   "USDCAD": 1.425
+   "USDCAD": 1.4252
   },
   "inception_date": "2026-05-14",
   "risk_free_rate": 0.029,
@@ -12,7 +12,7 @@
   "notes": "Positions, balances and transactions pulled from Questrade. Account numbers are deliberately not stored. The two self-directed accounts are combined; the custom-indexing account is excluded."
  },
  "profile": {
-  "blended_mer": 0.0037,
+  "blended_mer": 0.0036,
   "distribution_yield": 0,
   "holdings_count": 7,
   "etf_count": 1,
@@ -37,26 +37,10 @@
    "currency": "CAD",
    "quantity": 240,
    "avg_cost": 32.6677,
-   "price": 32.32,
-   "prev_close": 31.9,
-   "market_value": 7756.8,
-   "open_pnl": -83.44,
-   "sector": null,
-   "geography": null,
-   "market_cap_bucket": null
-  },
-  {
-   "symbol": "NXE.TO",
-   "name": "NXE.TO",
-   "account_id": "main",
-   "asset_type": "Stock",
-   "currency": "CAD",
-   "quantity": 600,
-   "avg_cost": 12.5967,
-   "price": 10.56,
-   "prev_close": 10.31,
-   "market_value": 6336,
-   "open_pnl": -1222,
+   "price": 32.18,
+   "prev_close": 32.32,
+   "market_value": 7723.2,
+   "open_pnl": -117.04,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -69,10 +53,26 @@
    "currency": "CAD",
    "quantity": 300,
    "avg_cost": 22.4277,
-   "price": 20.68,
-   "prev_close": 21,
-   "market_value": 6204,
-   "open_pnl": -524.31,
+   "price": 21.41,
+   "prev_close": 20.68,
+   "market_value": 6423,
+   "open_pnl": -305.31,
+   "sector": null,
+   "geography": null,
+   "market_cap_bucket": null
+  },
+  {
+   "symbol": "NXE.TO",
+   "name": "NXE.TO",
+   "account_id": "main",
+   "asset_type": "Stock",
+   "currency": "CAD",
+   "quantity": 600,
+   "avg_cost": 12.5967,
+   "price": 10.68,
+   "prev_close": 10.56,
+   "market_value": 6408,
+   "open_pnl": -1150,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -85,10 +85,10 @@
    "currency": "USD",
    "quantity": 44,
    "avg_cost": 18.1688,
-   "price": 13.33,
-   "prev_close": 13.25,
-   "market_value": 586.52,
-   "open_pnl": -212.91,
+   "price": 14.63,
+   "prev_close": 13.69,
+   "market_value": 643.72,
+   "open_pnl": -155.71,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -23239,6 +23239,11 @@
     "date": "2026-12-08",
     "value": 23160.87,
     "net_flow": 0
+   },
+   {
+    "date": "2026-12-09",
+    "value": 23499.91,
+    "net_flow": 0
    }
   ],
   "benchmarks": {
@@ -23361,7 +23366,11 @@
     },
     {
      "date": "2026-11-29",
-     "level": 187.17
+     "level": 184.28
+    },
+    {
+     "date": "2026-12-06",
+     "level": 183.77
     }
    ]
   }
