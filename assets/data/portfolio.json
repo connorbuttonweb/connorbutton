@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-09T22:45:15.480Z",
-  "as_of": "2026-12-09",
+  "generated_at": "2026-12-10T22:42:46.254Z",
+  "as_of": "2026-12-10",
   "base_currency": "CAD",
   "fx": {
-   "USDCAD": 1.4252
+   "USDCAD": 1.4294
   },
   "inception_date": "2026-05-14",
   "risk_free_rate": 0.029,
@@ -23,9 +23,9 @@
    "id": "main",
    "type": "Registered",
    "label": "Connor's Account",
-   "cash": 2026.18,
+   "cash": 2026.25,
    "currency": "CAD",
-   "buying_power": 25.66
+   "buying_power": 25.72
   }
  ],
  "positions": [
@@ -37,26 +37,10 @@
    "currency": "CAD",
    "quantity": 240,
    "avg_cost": 32.6677,
-   "price": 32.18,
-   "prev_close": 32.32,
-   "market_value": 7723.2,
-   "open_pnl": -117.04,
-   "sector": null,
-   "geography": null,
-   "market_cap_bucket": null
-  },
-  {
-   "symbol": "ARIS.TO",
-   "name": "ARIS.TO",
-   "account_id": "main",
-   "asset_type": "Stock",
-   "currency": "CAD",
-   "quantity": 300,
-   "avg_cost": 22.4277,
-   "price": 21.41,
-   "prev_close": 20.68,
-   "market_value": 6423,
-   "open_pnl": -305.31,
+   "price": 31.36,
+   "prev_close": 32.18,
+   "market_value": 7526.4,
+   "open_pnl": -313.84,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -69,10 +53,26 @@
    "currency": "CAD",
    "quantity": 600,
    "avg_cost": 12.5967,
-   "price": 10.68,
-   "prev_close": 10.56,
-   "market_value": 6408,
-   "open_pnl": -1150,
+   "price": 10.43,
+   "prev_close": 10.68,
+   "market_value": 6258,
+   "open_pnl": -1300,
+   "sector": null,
+   "geography": null,
+   "market_cap_bucket": null
+  },
+  {
+   "symbol": "ARIS.TO",
+   "name": "ARIS.TO",
+   "account_id": "main",
+   "asset_type": "Stock",
+   "currency": "CAD",
+   "quantity": 300,
+   "avg_cost": 22.4277,
+   "price": 20.01,
+   "prev_close": 21.41,
+   "market_value": 6003,
+   "open_pnl": -725.31,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -85,10 +85,10 @@
    "currency": "USD",
    "quantity": 44,
    "avg_cost": 18.1688,
-   "price": 14.63,
-   "prev_close": 13.69,
-   "market_value": 643.72,
-   "open_pnl": -155.71,
+   "price": 13.6,
+   "prev_close": 14.15,
+   "market_value": 598.4,
+   "open_pnl": -201.03,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -23243,6 +23243,11 @@
    {
     "date": "2026-12-09",
     "value": 23499.91,
+    "net_flow": 0
+   },
+   {
+    "date": "2026-12-10",
+    "value": 22671.1,
     "net_flow": 0
    }
   ],
