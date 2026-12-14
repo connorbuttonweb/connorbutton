@@ -2,8 +2,8 @@
  "meta": {
   "base_currency": "CAD",
   "first_snapshot": "2026-05-14",
-  "generated_at": "2026-12-12T12:19:04.695Z",
-  "as_of": "2026-12-11",
+  "generated_at": "2026-12-14T22:43:45.409Z",
+  "as_of": "2026-12-14",
   "price_source": "yahoo via market-proxy",
   "approximated": [
    "ENB29MAY26C77.00",
@@ -7196,6 +7196,54 @@
      "last_price": 0.51
     }
    }
+  },
+  {
+   "date": "2026-12-14",
+   "cash": 2026.4,
+   "positions": {
+    "FINN.TO": {
+     "qty": 240,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 31.28
+    },
+    "NXE.TO": {
+     "qty": 600,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 10.34
+    },
+    "ARIS.TO": {
+     "qty": 300,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 19.21
+    },
+    "IREN": {
+     "qty": 44,
+     "currency": "USD",
+     "multiplier": 1,
+     "last_price": 11.52
+    },
+    "NXE15JAN27C13.50.MX": {
+     "qty": 17,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.12
+    },
+    "NXE15JAN27C14.50.MX": {
+     "qty": 3,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.36
+    },
+    "NXE15JAN27P10.00.MX": {
+     "qty": -2,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.51
+    }
+   }
   }
  ],
  "flows": [
@@ -7301,7 +7349,7 @@
   },
   {
    "date": "2026-05-25",
-   "value": 11514.26,
+   "value": 11514.27,
    "net_flow": 0
   },
   {
@@ -7556,12 +7604,12 @@
   },
   {
    "date": "2026-08-06",
-   "value": 34439.46,
+   "value": 34439.45,
    "net_flow": 0
   },
   {
    "date": "2026-08-07",
-   "value": 34985.94,
+   "value": 34985.95,
    "net_flow": 0
   },
   {
@@ -8003,6 +8051,11 @@
    "date": "2026-12-11",
    "value": 22542.01,
    "net_flow": 0
+  },
+  {
+   "date": "2026-12-14",
+   "value": 22235.25,
+   "net_flow": 0
   }
  ],
  "benchmark": [
@@ -8048,7 +8101,7 @@
   },
   {
    "date": "2026-05-29",
-   "level": 184.8263
+   "level": 184.8264
   },
   {
    "date": "2026-06-01",
@@ -8593,6 +8646,10 @@
   {
    "date": "2026-12-11",
    "level": 180.42
+  },
+  {
+   "date": "2026-12-14",
+   "level": 179.03
   }
  ],
  "hypothetical": [
@@ -9183,6 +9240,10 @@
   {
    "date": "2026-12-11",
    "value": 20513.49
+  },
+  {
+   "date": "2026-12-14",
+   "value": 20206.75
   }
  ],
  "in_kind": [
