@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-14T22:43:44.654Z",
-  "as_of": "2026-12-14",
+  "generated_at": "2026-12-15T22:43:43.313Z",
+  "as_of": "2026-12-15",
   "base_currency": "CAD",
   "fx": {
-   "USDCAD": 1.4382
+   "USDCAD": 1.4426
   },
   "inception_date": "2026-05-14",
   "risk_free_rate": 0.029,
@@ -23,9 +23,9 @@
    "id": "main",
    "type": "Registered",
    "label": "Connor's Account",
-   "cash": 2026.4,
+   "cash": 2026.46,
    "currency": "CAD",
-   "buying_power": 25.87
+   "buying_power": 25.94
   }
  ],
  "positions": [
@@ -37,10 +37,10 @@
    "currency": "CAD",
    "quantity": 240,
    "avg_cost": 32.6677,
-   "price": 31.28,
-   "prev_close": 31.52,
-   "market_value": 7507.2,
-   "open_pnl": -333.04,
+   "price": 31.22,
+   "prev_close": 31.28,
+   "market_value": 7492.8,
+   "open_pnl": -347.44,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -53,10 +53,10 @@
    "currency": "CAD",
    "quantity": 600,
    "avg_cost": 12.5967,
-   "price": 10.34,
-   "prev_close": 10.26,
-   "market_value": 6204,
-   "open_pnl": -1354,
+   "price": 10.24,
+   "prev_close": 10.34,
+   "market_value": 6144,
+   "open_pnl": -1414,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -69,10 +69,10 @@
    "currency": "CAD",
    "quantity": 300,
    "avg_cost": 22.4277,
-   "price": 19.21,
-   "prev_close": 20.23,
-   "market_value": 5763,
-   "open_pnl": -965.31,
+   "price": 19.41,
+   "prev_close": 19.21,
+   "market_value": 5823,
+   "open_pnl": -905.31,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -85,10 +85,10 @@
    "currency": "USD",
    "quantity": 44,
    "avg_cost": 18.1688,
-   "price": 11.52,
-   "prev_close": 12.04,
-   "market_value": 506.88,
-   "open_pnl": -292.55,
+   "price": 11.79,
+   "prev_close": 11.49,
+   "market_value": 518.76,
+   "open_pnl": -280.67,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -23258,6 +23258,11 @@
    {
     "date": "2026-12-14",
     "value": 22231.69,
+    "net_flow": 0
+   },
+   {
+    "date": "2026-12-15",
+    "value": 22236.72,
     "net_flow": 0
    }
   ],
