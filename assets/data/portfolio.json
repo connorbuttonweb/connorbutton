@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-15T22:43:43.313Z",
-  "as_of": "2026-12-15",
+  "generated_at": "2026-12-16T22:43:40.585Z",
+  "as_of": "2026-12-16",
   "base_currency": "CAD",
   "fx": {
-   "USDCAD": 1.4426
+   "USDCAD": 1.4424
   },
   "inception_date": "2026-05-14",
   "risk_free_rate": 0.029,
@@ -37,10 +37,10 @@
    "currency": "CAD",
    "quantity": 240,
    "avg_cost": 32.6677,
-   "price": 31.22,
-   "prev_close": 31.28,
-   "market_value": 7492.8,
-   "open_pnl": -347.44,
+   "price": 31.94,
+   "prev_close": 31.22,
+   "market_value": 7665.6,
+   "open_pnl": -174.64,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -53,10 +53,10 @@
    "currency": "CAD",
    "quantity": 600,
    "avg_cost": 12.5967,
-   "price": 10.24,
-   "prev_close": 10.34,
-   "market_value": 6144,
-   "open_pnl": -1414,
+   "price": 10.31,
+   "prev_close": 10.24,
+   "market_value": 6186,
+   "open_pnl": -1372,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -69,10 +69,10 @@
    "currency": "CAD",
    "quantity": 300,
    "avg_cost": 22.4277,
-   "price": 19.41,
-   "prev_close": 19.21,
-   "market_value": 5823,
-   "open_pnl": -905.31,
+   "price": 19.22,
+   "prev_close": 19.41,
+   "market_value": 5766,
+   "open_pnl": -962.31,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -85,10 +85,10 @@
    "currency": "USD",
    "quantity": 44,
    "avg_cost": 18.1688,
-   "price": 11.79,
-   "prev_close": 11.49,
-   "market_value": 518.76,
-   "open_pnl": -280.67,
+   "price": 12.31,
+   "prev_close": 11.86,
+   "market_value": 541.64,
+   "open_pnl": -257.79,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -101,10 +101,10 @@
    "currency": "CAD",
    "quantity": 17,
    "avg_cost": 0.11,
-   "price": 0.12,
+   "price": 0.07,
    "prev_close": 0.12,
-   "market_value": 2.04,
-   "open_pnl": 0.17,
+   "market_value": 1.19,
+   "open_pnl": -0.68,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -23264,6 +23264,11 @@
     "date": "2026-12-15",
     "value": 22236.72,
     "net_flow": 0
+   },
+   {
+    "date": "2026-12-16",
+    "value": 22426.57,
+    "net_flow": 0
    }
   ],
   "benchmarks": {
@@ -23390,7 +23395,11 @@
     },
     {
      "date": "2026-12-06",
-     "level": 183.77
+     "level": 180.42
+    },
+    {
+     "date": "2026-12-13",
+     "level": 176.65
     }
    ]
   }
