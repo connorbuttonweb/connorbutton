@@ -40,3 +40,30 @@ jobs:
           git add assets/data/history.json
           git commit -m "data: reprice portfolio history $(date -u +%F)"
           git push
+
+      # The Questrade routine can end "successfully" without banking anything:
+      # on 2026-11-30 and 12-01 it lost its write path and stopped, and on
+      # 11-13/19/20/25 the merge rejected its pull. Every one of those runs
+      # showed green somewhere. Fail loudly here instead, so GitHub's
+      # failed-run email goes out. Runs last, after the reprice is pushed, so it
+      # never blocks the series from advancing.
+      - name: Check the Questrade routine is still banking snapshots
+        run: |
+          node -e '
+            const h = require("./assets/data/history.json");
+            const last = h.snapshots[h.snapshots.length - 1].date;
+            /* Scheduled runs often start hours late, so judge by the market date in Toronto. */
+            const today = new Intl.DateTimeFormat("en-CA", { timeZone: "America/Toronto" }).format(new Date());
+            let lag = 0;
+            for (const d = new Date(last + "T12:00:00Z"); ; ) {
+              d.setUTCDate(d.getUTCDate() + 1);
+              if (d.toISOString().slice(0, 10) > today) break;
+              if (d.getUTCDay() !== 0 && d.getUTCDay() !== 6) lag++;
+            }
+            console.log("newest snapshot " + last + ", today (Toronto) " + today + ", weekdays since: " + lag);
+            /* One weekday of grace absorbs a single market holiday. */
+            if (lag >= 2) {
+              console.log("::error::No Questrade snapshot since " + last + ". Check the Portfolio refresh scheduled task on claude.ai and the Process portfolio snapshot workflow.");
+              process.exit(1);
+            }
+          '

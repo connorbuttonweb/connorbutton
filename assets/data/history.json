@@ -2,7 +2,7 @@
  "meta": {
   "base_currency": "CAD",
   "first_snapshot": "2026-05-14",
-  "generated_at": "2026-12-17T03:14:42.766Z",
+  "generated_at": "2026-12-17T17:24:22.604Z",
   "as_of": "2026-12-16",
   "price_source": "yahoo via market-proxy",
   "approximated": [
@@ -6508,6 +6508,48 @@
    }
   },
   {
+   "date": "2026-11-13",
+   "cash": 2012.46,
+   "positions": {
+    "FINN.TO": {
+     "qty": 315,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 32.71
+    },
+    "NXE.TO": {
+     "qty": 621.6746,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 11.05
+    },
+    "ARIS.TO": {
+     "qty": 300,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 21.01
+    },
+    "IREN": {
+     "qty": 44,
+     "currency": "USD",
+     "multiplier": 1,
+     "last_price": 17.72
+    },
+    "NXE15JAN27C14.50.MX": {
+     "qty": 3,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.36
+    },
+    "NXE15JAN27P10.00.MX": {
+     "qty": -2,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.35
+    }
+   }
+  },
+  {
    "date": "2026-11-16",
    "cash": 2012.45,
    "positions": {
@@ -6634,6 +6676,90 @@
    }
   },
   {
+   "date": "2026-11-19",
+   "cash": 2012.55,
+   "positions": {
+    "FINN.TO": {
+     "qty": 315,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 31.44
+    },
+    "NXE.TO": {
+     "qty": 621.6746,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 9.94
+    },
+    "ARIS.TO": {
+     "qty": 300,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 18.31
+    },
+    "IREN": {
+     "qty": 44,
+     "currency": "USD",
+     "multiplier": 1,
+     "last_price": 14.52
+    },
+    "NXE15JAN27C14.50.MX": {
+     "qty": 3,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.36
+    },
+    "NXE15JAN27P10.00.MX": {
+     "qty": -2,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.7
+    }
+   }
+  },
+  {
+   "date": "2026-11-20",
+   "cash": 2012.57,
+   "positions": {
+    "FINN.TO": {
+     "qty": 315,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 30.38
+    },
+    "NXE.TO": {
+     "qty": 621.6746,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 9.19
+    },
+    "ARIS.TO": {
+     "qty": 300,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 17.23
+    },
+    "IREN": {
+     "qty": 44,
+     "currency": "USD",
+     "multiplier": 1,
+     "last_price": 12.24
+    },
+    "NXE15JAN27C14.50.MX": {
+     "qty": 3,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.36
+    },
+    "NXE15JAN27P10.00.MX": {
+     "qty": -2,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.7
+    }
+   }
+  },
+  {
    "date": "2026-11-23",
    "cash": 2012.59,
    "positions": {
@@ -6702,6 +6828,48 @@
      "currency": "USD",
      "multiplier": 1,
      "last_price": 13.02
+    },
+    "NXE15JAN27C14.50.MX": {
+     "qty": 3,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.36
+    },
+    "NXE15JAN27P10.00.MX": {
+     "qty": -2,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 1.05
+    }
+   }
+  },
+  {
+   "date": "2026-11-25",
+   "cash": 2012.45,
+   "positions": {
+    "FINN.TO": {
+     "qty": 315,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 30.77
+    },
+    "NXE.TO": {
+     "qty": 621.6746,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 9.89
+    },
+    "ARIS.TO": {
+     "qty": 300,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 18.31
+    },
+    "IREN": {
+     "qty": 44,
+     "currency": "USD",
+     "multiplier": 1,
+     "last_price": 12.89
     },
     "NXE15JAN27C14.50.MX": {
      "qty": 3,
@@ -7675,7 +7843,7 @@
   },
   {
    "date": "2026-07-29",
-   "value": 31259.5,
+   "value": 31259.49,
    "net_flow": 0
   },
   {
@@ -7725,7 +7893,7 @@
   },
   {
    "date": "2026-08-13",
-   "value": 35335.81,
+   "value": 35325.81,
    "net_flow": 0
   },
   {
@@ -7760,12 +7928,12 @@
   },
   {
    "date": "2026-08-24",
-   "value": 32326.68,
+   "value": 32308.68,
    "net_flow": 0
   },
   {
    "date": "2026-08-25",
-   "value": 32480.6,
+   "value": 32534.6,
    "net_flow": 0
   },
   {
@@ -7775,7 +7943,7 @@
   },
   {
    "date": "2026-08-27",
-   "value": 32560.06,
+   "value": 32698.66,
    "net_flow": 0
   },
   {
@@ -7795,7 +7963,7 @@
   },
   {
    "date": "2026-09-02",
-   "value": 32358.18,
+   "value": 32362.38,
    "net_flow": 0
   },
   {
@@ -7815,17 +7983,17 @@
   },
   {
    "date": "2026-09-09",
-   "value": 32602.8,
+   "value": 32613.3,
    "net_flow": 0
   },
   {
    "date": "2026-09-10",
-   "value": 32360.28,
+   "value": 32314.08,
    "net_flow": 0
   },
   {
    "date": "2026-09-11",
-   "value": 31974.2,
+   "value": 31972.1,
    "net_flow": 0
   },
   {
@@ -7845,7 +8013,7 @@
   },
   {
    "date": "2026-09-17",
-   "value": 32416.22,
+   "value": 32416.21,
    "net_flow": 0
   },
   {
@@ -7860,27 +8028,27 @@
   },
   {
    "date": "2026-09-22",
-   "value": 33071.07,
+   "value": 33100.47,
    "net_flow": 0
   },
   {
    "date": "2026-09-23",
-   "value": 32692.15,
+   "value": 32681.65,
    "net_flow": 0
   },
   {
    "date": "2026-09-24",
-   "value": 32641.73,
+   "value": 32654.33,
    "net_flow": 0
   },
   {
    "date": "2026-09-25",
-   "value": 32717.05,
+   "value": 32738.05,
    "net_flow": 0
   },
   {
    "date": "2026-09-28",
-   "value": 32431.16,
+   "value": 32397.56,
    "net_flow": 0
   },
   {
@@ -7920,7 +8088,7 @@
   },
   {
    "date": "2026-10-08",
-   "value": 32326.93,
+   "value": 32329.93,
    "net_flow": 0
   },
   {
@@ -7940,12 +8108,12 @@
   },
   {
    "date": "2026-10-15",
-   "value": 32418.29,
+   "value": 32413.84,
    "net_flow": 0
   },
   {
    "date": "2026-10-16",
-   "value": 31731.6,
+   "value": 31728.4,
    "net_flow": 0
   },
   {
@@ -7975,7 +8143,7 @@
   },
   {
    "date": "2026-10-26",
-   "value": 27087.12,
+   "value": 27083.92,
    "net_flow": 0
   },
   {
@@ -7985,7 +8153,7 @@
   },
   {
    "date": "2026-10-28",
-   "value": 28050.76,
+   "value": 28104.31,
    "net_flow": 0
   },
   {
@@ -7995,12 +8163,12 @@
   },
   {
    "date": "2026-10-30",
-   "value": 26101.26,
+   "value": 26098.11,
    "net_flow": 0
   },
   {
    "date": "2026-11-02",
-   "value": 25600.56,
+   "value": 25594.26,
    "net_flow": 0
   },
   {
@@ -8010,7 +8178,7 @@
   },
   {
    "date": "2026-11-04",
-   "value": 26311.32,
+   "value": 26550.72,
    "net_flow": 0
   },
   {
@@ -8030,7 +8198,7 @@
   },
   {
    "date": "2026-11-10",
-   "value": 27326.79,
+   "value": 27329.94,
    "net_flow": 0
   },
   {
@@ -8040,12 +8208,12 @@
   },
   {
    "date": "2026-11-12",
-   "value": 26716.09,
+   "value": 26712.94,
    "net_flow": 0
   },
   {
    "date": "2026-11-13",
-   "value": 26621.14,
+   "value": 26629.13,
    "net_flow": 0
   },
   {
@@ -8060,17 +8228,17 @@
   },
   {
    "date": "2026-11-18",
-   "value": 25216.8,
+   "value": 25219.95,
    "net_flow": 0
   },
   {
    "date": "2026-11-19",
-   "value": 24664.21,
+   "value": 24496.92,
    "net_flow": 0
   },
   {
    "date": "2026-11-20",
-   "value": 23711.31,
+   "value": 23210.14,
    "net_flow": 0
   },
   {
@@ -8080,12 +8248,12 @@
   },
   {
    "date": "2026-11-24",
-   "value": 23968.09,
+   "value": 23927.14,
    "net_flow": 0
   },
   {
    "date": "2026-11-25",
-   "value": 24259.6,
+   "value": 24152.34,
    "net_flow": 0
   },
   {
@@ -8120,7 +8288,7 @@
   },
   {
    "date": "2026-12-04",
-   "value": 23296.85,
+   "value": 23272.85,
    "net_flow": 0
   },
   {
@@ -8135,17 +8303,17 @@
   },
   {
    "date": "2026-12-09",
-   "value": 23511.87,
+   "value": 23478.27,
    "net_flow": 0
   },
   {
    "date": "2026-12-10",
-   "value": 22677.21,
+   "value": 22679.61,
    "net_flow": 0
   },
   {
    "date": "2026-12-11",
-   "value": 22542.01,
+   "value": 22582.81,
    "net_flow": 0
   },
   {
@@ -8207,7 +8375,7 @@
   },
   {
    "date": "2026-05-29",
-   "level": 184.8263
+   "level": 184.8264
   },
   {
    "date": "2026-06-01",
@@ -9365,7 +9533,7 @@
   },
   {
    "date": "2026-12-16",
-   "value": 20397.59
+   "value": 20224.79
   }
  ],
  "in_kind": [

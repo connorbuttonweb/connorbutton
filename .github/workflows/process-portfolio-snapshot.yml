@@ -1,11 +1,10 @@
 name: Process portfolio snapshot
 
-# The Questrade routine runs in a sandbox with no git push credentials and a
-# 25,000-token cap on its only write channel (the GitHub MCP file-write
-# tool), so it can't push portfolio.json (~230,000 tokens) directly. Instead
-# it writes just the small raw pull to assets/data/pending-snapshot.json.
-# This workflow — on a runner with real push access and open egress — does
-# the actual merge, reprice and publish.
+# The Questrade routine (a claude.ai scheduled task) only pulls: it commits
+# the small raw pull to assets/data/pending-snapshot.json with `git push`
+# (authored as connorbuttonweb) and never touches portfolio.json (~230,000
+# tokens) or history.json itself. This workflow, on a runner with open
+# egress to the price feed, does the actual merge, reprice and publish.
 
 on:
   push:

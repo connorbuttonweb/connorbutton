@@ -163,6 +163,18 @@ function balancesOf(a) {
   return (a && a.balances && a.balances.balances) || (a && a.balances) || {};
 }
 
+/* Positions arrive the same two ways: the bare array, or the raw get_positions
+   envelope ({ positions: [...] }). Reading only the array form crashed the merge
+   on 2026-11-19 and 2026-11-20 and lost both days' snapshots. Anything else is a
+   malformed pull, and is refused rather than read as "holds nothing". */
+function positionsOf(a) {
+  const p = a && a.positions;
+  if (p == null) return [];
+  if (Array.isArray(p)) return p;
+  if (Array.isArray(p.positions)) return p.positions;
+  die('account positions are neither an array nor a { positions: [...] } envelope');
+}
+
 /* The figures are rounded to the cent, so (comb - cad) carries up to ±$0.01 of
    rounding and an account's implied rate is only good to about ±0.01 / usd. A
    fixed 0.001 tolerance therefore failed on a tiny USD balance: on 2026-12-04 an
@@ -249,7 +261,7 @@ function classify(symbol, q, name) {
    wrong whenever the share counts differ. */
 const bySymbol = new Map();
 accountsIn.forEach(a => {
-  (a.positions || []).forEach(p => {
+  positionsOf(a).forEach(p => {
     const sym = p.instrument || p.symbol;
     if (!sym) return;
     const e = bySymbol.get(sym) || { symbol: sym, qty: 0, cost: 0 };

@@ -46,6 +46,18 @@ const SYMBOL_OVERRIDES = {
   'GOLD.QM': 'GC=F'
 };
 
+/* Symbols whose Yahoo series is a DIFFERENT VENUE from the one the brokerage
+   quotes, so on any day a snapshot was taken the brokerage's recorded close is
+   the better price and wins. Yahoo has no FINN.TO; FINN.NE is the thin Cboe
+   Canada line, whose bar often repeats the prior close or lands on a stray print.
+   Checked against Questrade's own 1d candles for 2026-11-16 .. 12-16: 10 of 23
+   FINN.NE closes were wrong, e.g. 11-20 31.97 vs 30.37 (~$500 on 315 units) and
+   12-16 31.22 vs 31.94, which moved that day's value by $173 between two reprices.
+   Days without a snapshot still fall back to the Yahoo series. Only add a symbol
+   here whose brokerage listing has no extended-hours session: a US stock's
+   snapshot price can be an after-hours print, not its close. */
+const BROKER_CLOSE_ON_SNAPSHOT = new Set(['FINN.TO']);
+
 /* Resolved lookup: overrides, plus whatever resolveSymbols works out at runtime
    and whatever a previous run cached in history.meta.symbol_map. */
 const YAHOO_SYMBOLS = Object.assign({}, SYMBOL_OVERRIDES);
@@ -735,6 +747,9 @@ function buildSeries(prices) {
         approximated.add(sym);
       } else {
         px = lastClose[YAHOO_SYMBOLS[sym]];
+        if (snap.date === date && BROKER_CLOSE_ON_SNAPSHOT.has(sym) && pos.last_price != null) {
+          px = pos.last_price;                      // see BROKER_CLOSE_ON_SNAPSHOT
+        }
         /* A gap in an otherwise-resolved series used to drop the whole day, which
            truncated the curve with no error anywhere — the same visible symptom
            as a missing mapping. Fall back to the brokerage's own last price and
