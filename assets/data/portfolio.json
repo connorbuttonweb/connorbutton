@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-16T22:43:40.585Z",
-  "as_of": "2026-12-16",
+  "generated_at": "2026-12-17T22:44:04.965Z",
+  "as_of": "2026-12-17",
   "base_currency": "CAD",
   "fx": {
-   "USDCAD": 1.4424
+   "USDCAD": 1.4484
   },
   "inception_date": "2026-05-14",
   "risk_free_rate": 0.029,
@@ -23,9 +23,9 @@
    "id": "main",
    "type": "Registered",
    "label": "Connor's Account",
-   "cash": 2026.46,
+   "cash": 2026.56,
    "currency": "CAD",
-   "buying_power": 25.94
+   "buying_power": 26.03
   }
  ],
  "positions": [
@@ -37,10 +37,10 @@
    "currency": "CAD",
    "quantity": 240,
    "avg_cost": 32.6677,
-   "price": 31.94,
-   "prev_close": 31.22,
-   "market_value": 7665.6,
-   "open_pnl": -174.64,
+   "price": 32.6,
+   "prev_close": 31.94,
+   "market_value": 7824,
+   "open_pnl": -16.24,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -53,10 +53,10 @@
    "currency": "CAD",
    "quantity": 600,
    "avg_cost": 12.5967,
-   "price": 10.31,
-   "prev_close": 10.24,
-   "market_value": 6186,
-   "open_pnl": -1372,
+   "price": 10.65,
+   "prev_close": 10.31,
+   "market_value": 6390,
+   "open_pnl": -1168,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -69,10 +69,10 @@
    "currency": "CAD",
    "quantity": 300,
    "avg_cost": 22.4277,
-   "price": 19.22,
-   "prev_close": 19.41,
-   "market_value": 5766,
-   "open_pnl": -962.31,
+   "price": 19.62,
+   "prev_close": 19.22,
+   "market_value": 5886,
+   "open_pnl": -842.31,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -85,10 +85,10 @@
    "currency": "USD",
    "quantity": 44,
    "avg_cost": 18.1688,
-   "price": 12.31,
-   "prev_close": 11.86,
-   "market_value": 541.64,
-   "open_pnl": -257.79,
+   "price": 12.95,
+   "prev_close": 12.05,
+   "market_value": 569.8,
+   "open_pnl": -229.63,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -102,7 +102,7 @@
    "quantity": 17,
    "avg_cost": 0.11,
    "price": 0.07,
-   "prev_close": 0.12,
+   "prev_close": 0.07,
    "market_value": 1.19,
    "open_pnl": -0.68,
    "sector": null,
@@ -23269,6 +23269,11 @@
     "date": "2026-12-16",
     "value": 22426.57,
     "net_flow": 0
+   },
+   {
+    "date": "2026-12-17",
+    "value": 22953.11,
+    "net_flow": 0
    }
   ],
   "benchmarks": {
@@ -23399,7 +23404,7 @@
     },
     {
      "date": "2026-12-13",
-     "level": 176.65
+     "level": 179.25
     }
    ]
   }

@@ -2,8 +2,8 @@
  "meta": {
   "base_currency": "CAD",
   "first_snapshot": "2026-05-14",
-  "generated_at": "2026-12-17T17:24:22.604Z",
-  "as_of": "2026-12-16",
+  "generated_at": "2026-12-17T22:44:06.112Z",
+  "as_of": "2026-12-17",
   "price_source": "yahoo via market-proxy",
   "approximated": [
    "ENB29MAY26C77.00",
@@ -7508,6 +7508,54 @@
      "last_price": 0.51
     }
    }
+  },
+  {
+   "date": "2026-12-17",
+   "cash": 2026.56,
+   "positions": {
+    "FINN.TO": {
+     "qty": 240,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 32.6
+    },
+    "NXE.TO": {
+     "qty": 600,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 10.65
+    },
+    "ARIS.TO": {
+     "qty": 300,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 19.62
+    },
+    "IREN": {
+     "qty": 44,
+     "currency": "USD",
+     "multiplier": 1,
+     "last_price": 12.95
+    },
+    "NXE15JAN27C13.50.MX": {
+     "qty": 17,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.07
+    },
+    "NXE15JAN27C14.50.MX": {
+     "qty": 3,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.36
+    },
+    "NXE15JAN27P10.00.MX": {
+     "qty": -2,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.51
+    }
+   }
   }
  ],
  "flows": [
@@ -7613,7 +7661,7 @@
   },
   {
    "date": "2026-05-25",
-   "value": 11514.26,
+   "value": 11514.27,
    "net_flow": 0
   },
   {
@@ -8013,7 +8061,7 @@
   },
   {
    "date": "2026-09-17",
-   "value": 32416.21,
+   "value": 32416.22,
    "net_flow": 0
   },
   {
@@ -8329,6 +8377,11 @@
   {
    "date": "2026-12-16",
    "value": 22425.3,
+   "net_flow": 0
+  },
+  {
+   "date": "2026-12-17",
+   "value": 22965.73,
    "net_flow": 0
   }
  ],
@@ -8932,6 +8985,10 @@
   {
    "date": "2026-12-16",
    "level": 179.25
+  },
+  {
+   "date": "2026-12-17",
+   "level": 184.65
   }
  ],
  "hypothetical": [
@@ -9534,6 +9591,10 @@
   {
    "date": "2026-12-16",
    "value": 20224.79
+  },
+  {
+   "date": "2026-12-17",
+   "value": 20937.92
   }
  ],
  "in_kind": [
