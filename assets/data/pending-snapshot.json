@@ -1,0 +1,653 @@
+{
+  "as_of": "2026-12-18",
+  "accounts": [
+    {
+      "positions": [
+        {
+          "id": "7217055d-0d69-4242-0979-2a8717190748",
+          "instrument": "IREN",
+          "qty": 44,
+          "avgPrice": 18.1688,
+          "side": "buy"
+        },
+        {
+          "id": "13040b87-5206-4332-0b67-339e3f5b0636",
+          "instrument": "NXE.TO",
+          "qty": 100,
+          "avgPrice": 11.53,
+          "side": "buy"
+        },
+        {
+          "id": "6b051285-0bbb-4b42-02d8-a5a11a423d49",
+          "instrument": "FINN.TO",
+          "qty": 50,
+          "avgPrice": 32.9864,
+          "side": "buy"
+        }
+      ],
+      "balances": {
+        "balances": {
+          "maxBuyingPower": {
+            "cad": "$0.02",
+            "usd": "$8.51",
+            "combinedCad": "$12.04",
+            "combinedUsd": "$8.52"
+          },
+          "totalBuyingPower": {
+            "cad": "$0.02",
+            "usd": "$8.51",
+            "combinedCad": "$12.04",
+            "combinedUsd": "$8.52"
+          },
+          "buyingPower": {
+            "cad": "$0.02",
+            "usd": "$8.51",
+            "combinedCad": "$12.04",
+            "combinedUsd": "$8.52"
+          },
+          "totalEquity": {
+            "cad": "$2,763.52",
+            "usd": "$635.07",
+            "combinedCad": "$3,680.64",
+            "combinedUsd": "$2,548.70"
+          },
+          "marketValue": {
+            "cad": "$2,763.50",
+            "usd": "$626.56",
+            "combinedCad": "$3,668.33",
+            "combinedUsd": "$2,540.18"
+          },
+          "cash": {
+            "cad": "$0.02",
+            "usd": "$8.51",
+            "combinedCad": "$12.31",
+            "combinedUsd": "$8.52"
+          }
+        },
+        "profit": {
+          "dayPnl": {
+            "cad": "$68.50",
+            "usd": "$46.20",
+            "combinedCad": "$135.22",
+            "combinedUsd": "$93.63"
+          },
+          "closedPnl": {
+            "cad": "$41.47",
+            "usd": "-$0.19",
+            "combinedCad": "$41.20",
+            "combinedUsd": "$28.53"
+          },
+          "openPnl": {
+            "cad": "-$38.82",
+            "usd": "-$172.87",
+            "combinedCad": "-$288.47",
+            "combinedUsd": "-$199.75"
+          }
+        }
+      }
+    },
+    {
+      "positions": [
+        {
+          "id": "7f280a59-145c-4f62-03de-449a0c937d6f",
+          "instrument": "NXE15JAN27C13.50.MX",
+          "qty": 17,
+          "avgPrice": 0.11,
+          "side": "buy"
+        },
+        {
+          "id": "20730932-7538-4042-0eb3-0a99755e0b42",
+          "instrument": "NXE15JAN27P10.00.MX",
+          "qty": -2,
+          "avgPrice": 0.35,
+          "side": "sell"
+        },
+        {
+          "id": "0c5b012e-165e-4c82-05e0-469c83650e81",
+          "instrument": "NXE15JAN27C14.50.MX",
+          "qty": 3,
+          "avgPrice": 1.7,
+          "side": "buy"
+        },
+        {
+          "id": "2919136b-114b-4962-0448-c19b0c641469",
+          "instrument": "ARIS.TO",
+          "qty": 300,
+          "avgPrice": 22.4277,
+          "side": "buy"
+        },
+        {
+          "id": "13040b87-5206-4332-0b67-339e3f5b0636",
+          "instrument": "NXE.TO",
+          "qty": 500,
+          "avgPrice": 12.81,
+          "side": "buy"
+        },
+        {
+          "id": "6b051285-0bbb-4b42-02d8-a5a11a423d49",
+          "instrument": "FINN.TO",
+          "qty": 190,
+          "avgPrice": 32.5838,
+          "side": "buy"
+        }
+      ],
+      "balances": {
+        "balances": {
+          "maxBuyingPower": {
+            "cad": "$2.64",
+            "usd": "$7.99",
+            "combinedCad": "$13.93",
+            "combinedUsd": "$9.78"
+          },
+          "totalBuyingPower": {
+            "cad": "$2.64",
+            "usd": "$7.99",
+            "combinedCad": "$13.93",
+            "combinedUsd": "$9.78"
+          },
+          "buyingPower": {
+            "cad": "$2.64",
+            "usd": "$7.99",
+            "combinedCad": "$13.93",
+            "combinedUsd": "$9.78"
+          },
+          "totalEquity": {
+            "cad": "$19,811.54",
+            "usd": "$7.99",
+            "combinedCad": "$19,823.08",
+            "combinedUsd": "$13,726.76"
+          },
+          "marketValue": {
+            "cad": "$17,808.90",
+            "usd": "$0.00",
+            "combinedCad": "$17,808.90",
+            "combinedUsd": "$12,332.01"
+          },
+          "cash": {
+            "cad": "$2,002.64",
+            "usd": "$7.99",
+            "combinedCad": "$2,014.18",
+            "combinedUsd": "$1,394.75"
+          }
+        },
+        "profit": {
+          "dayPnl": {
+            "cad": "$424.90",
+            "usd": "$0.00",
+            "combinedCad": "$424.90",
+            "combinedUsd": "$294.23"
+          },
+          "closedPnl": {
+            "cad": "-$266.60",
+            "usd": "$0.00",
+            "combinedCad": "-$266.60",
+            "combinedUsd": "-$184.61"
+          },
+          "openPnl": {
+            "cad": "-$2,142.39",
+            "usd": "$0.00",
+            "combinedCad": "-$2,142.39",
+            "combinedUsd": "-$1,483.53"
+          }
+        }
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "securityUuid": "7217055d-0d69-4242-0979-2a8717190748",
+      "symbol": "IREN",
+      "currency": "USD",
+      "bidPrice": 14.23,
+      "bidSize": 100,
+      "askPrice": 14.25,
+      "askSize": 6800,
+      "lastPrice": 14.24,
+      "quoteTime": "2026-12-18T22:40:58Z",
+      "lastTradeTime": "2026-12-18T22:40:44Z",
+      "lastTradeSize": 100,
+      "tick": "Down",
+      "volume": 83222851,
+      "openPrice": 12.9,
+      "highPrice": 14.235,
+      "lowPrice": 12.87,
+      "highPrice52Weeks": 70.7066,
+      "lowPrice52Weeks": 11.07,
+      "volumeWeightedAveragePrice": 13.690413,
+      "priceChangeAmount": 0.99,
+      "priceChangePercent": 0.075057,
+      "afterHourPriceChangeAmount": 0.06,
+      "afterHourPriceChangePercent": 0.004231,
+      "isTradingHour": false,
+      "marketSector": "nasdaq",
+      "snapDateTime": "2026-12-18T22:40:58Z",
+      "delay": false,
+      "marketState": "Post-market",
+      "peRatio": 0,
+      "dividendYield": 0,
+      "eps": -3.96,
+      "sharesOutstanding": 424357000,
+      "averageVolume20Days": 82149814,
+      "averageVolume3Months": 66812533,
+      "lastDividendAmount": 0,
+      "lastExDividendDate": null,
+      "lastDividendPayDate": null
+    },
+    {
+      "securityUuid": "13040b87-5206-4332-0b67-339e3f5b0636",
+      "symbol": "NXE.TO",
+      "currency": "CAD",
+      "bidPrice": 10.88,
+      "bidSize": 15,
+      "askPrice": 10.95,
+      "askSize": 40,
+      "lastPrice": 10.9,
+      "quoteTime": "2026-12-18T21:12:23Z",
+      "lastTradeTime": "2026-12-18T21:00:00Z",
+      "lastTradeSize": 1900,
+      "tick": "Down",
+      "volume": 3647854,
+      "openPrice": 10.59,
+      "highPrice": 11.12,
+      "lowPrice": 10.52,
+      "highPrice52Weeks": 18.91,
+      "lowPrice52Weeks": 9.12,
+      "volumeWeightedAveragePrice": 10.890445,
+      "priceChangeAmount": 0.25,
+      "priceChangePercent": 0.023474,
+      "afterHourPriceChangeAmount": 0,
+      "afterHourPriceChangePercent": 0,
+      "isTradingHour": false,
+      "marketSector": "tsx",
+      "snapDateTime": "2026-12-18T22:40:58Z",
+      "delay": false,
+      "marketState": "Closed",
+      "peRatio": 0,
+      "dividendYield": 0,
+      "eps": -0.24,
+      "sharesOutstanding": 688034761,
+      "averageVolume20Days": 1989767,
+      "averageVolume3Months": 2081322,
+      "lastDividendAmount": 0,
+      "lastExDividendDate": null,
+      "lastDividendPayDate": null
+    },
+    {
+      "securityUuid": "2919136b-114b-4962-0448-c19b0c641469",
+      "symbol": "ARIS.TO",
+      "currency": "CAD",
+      "bidPrice": 19.3,
+      "bidSize": 12,
+      "askPrice": 19.86,
+      "askSize": 1,
+      "lastPrice": 19.57,
+      "quoteTime": "2026-12-18T21:11:00Z",
+      "lastTradeTime": "2026-12-18T21:00:00Z",
+      "lastTradeSize": 1200,
+      "tick": "Down",
+      "volume": 572652,
+      "openPrice": 18.91,
+      "highPrice": 19.76,
+      "lowPrice": 18.91,
+      "highPrice52Weeks": 31.47,
+      "lowPrice52Weeks": 16.46,
+      "volumeWeightedAveragePrice": 19.538453,
+      "priceChangeAmount": -0.05,
+      "priceChangePercent": -0.002548,
+      "afterHourPriceChangeAmount": 0,
+      "afterHourPriceChangePercent": 0,
+      "isTradingHour": false,
+      "marketSector": "tsx",
+      "snapDateTime": "2026-12-18T22:40:58Z",
+      "delay": false,
+      "marketState": "Closed",
+      "peRatio": 8.98131,
+      "dividendYield": 0,
+      "eps": 2.14,
+      "sharesOutstanding": 206700000,
+      "averageVolume20Days": 906027,
+      "averageVolume3Months": 813432,
+      "lastDividendAmount": 0.015,
+      "lastExDividendDate": "2022-08-30T04:00:00Z",
+      "lastDividendPayDate": "2022-09-15T04:00:00Z"
+    },
+    {
+      "securityUuid": "6b051285-0bbb-4b42-02d8-a5a11a423d49",
+      "symbol": "FINN.TO",
+      "currency": "CAD",
+      "bidPrice": 33.23,
+      "bidSize": 1,
+      "askPrice": 33.64,
+      "askSize": 1,
+      "lastPrice": 33.41,
+      "quoteTime": "2026-12-18T22:30:00Z",
+      "lastTradeTime": "2026-12-18T20:59:59Z",
+      "lastTradeSize": 2000,
+      "tick": null,
+      "volume": 334591,
+      "openPrice": 32.73,
+      "highPrice": 33.49,
+      "lowPrice": 32.71,
+      "highPrice52Weeks": 35.82,
+      "lowPrice52Weeks": 22.13,
+      "volumeWeightedAveragePrice": 33.159804,
+      "priceChangeAmount": 0.81,
+      "priceChangePercent": 0.024847,
+      "afterHourPriceChangeAmount": 0,
+      "afterHourPriceChangePercent": 0,
+      "isTradingHour": false,
+      "marketSector": "neo",
+      "snapDateTime": "2026-12-18T22:40:58Z",
+      "delay": false,
+      "marketState": "Closed",
+      "peRatio": 0,
+      "dividendYield": 0,
+      "eps": null,
+      "sharesOutstanding": null,
+      "averageVolume20Days": 432559,
+      "averageVolume3Months": 386211,
+      "lastDividendAmount": 0,
+      "lastExDividendDate": null,
+      "lastDividendPayDate": null
+    },
+    {
+      "securityUuid": "7f280a59-145c-4f62-03de-449a0c937d6f",
+      "symbol": "NXE15JAN27C13.50.MX",
+      "currency": "CAD",
+      "bidPrice": 0.01,
+      "bidSize": 347,
+      "askPrice": 0.08,
+      "askSize": 45,
+      "lastPrice": 0.07,
+      "quoteTime": "2026-12-18T20:55:26Z",
+      "lastTradeTime": "2026-12-16T18:36:04Z",
+      "lastTradeSize": null,
+      "tick": null,
+      "volume": null,
+      "openPrice": null,
+      "highPrice": null,
+      "lowPrice": null,
+      "highPrice52Weeks": null,
+      "lowPrice52Weeks": null,
+      "volumeWeightedAveragePrice": null,
+      "priceChangeAmount": 0,
+      "priceChangePercent": 0,
+      "afterHourPriceChangeAmount": 0,
+      "afterHourPriceChangePercent": 0,
+      "isTradingHour": false,
+      "marketSector": "mx",
+      "snapDateTime": "2026-12-18T22:40:58Z",
+      "delay": false,
+      "marketState": "Closed",
+      "peRatio": null,
+      "dividendYield": null,
+      "eps": null,
+      "sharesOutstanding": null,
+      "averageVolume20Days": null,
+      "averageVolume3Months": null,
+      "lastDividendAmount": null,
+      "lastExDividendDate": null,
+      "lastDividendPayDate": null,
+      "greeks": {
+        "delta": 0.071259,
+        "gamma": 0.090719,
+        "theta": -0.00356,
+        "vega": 0.004188,
+        "rho": 0.000582,
+        "impliedVolatility": 0.487695,
+        "inTheMoneyProbability": 0.05230672,
+        "inTheMoney": false
+      }
+    },
+    {
+      "securityUuid": "20730932-7538-4042-0eb3-0a99755e0b42",
+      "symbol": "NXE15JAN27P10.00.MX",
+      "currency": "CAD",
+      "bidPrice": 0.18,
+      "bidSize": 468,
+      "askPrice": 0.25,
+      "askSize": 106,
+      "lastPrice": 0.51,
+      "quoteTime": "2026-12-18T20:57:17Z",
+      "lastTradeTime": "2026-11-30T15:36:34Z",
+      "lastTradeSize": null,
+      "tick": null,
+      "volume": null,
+      "openPrice": null,
+      "highPrice": null,
+      "lowPrice": null,
+      "highPrice52Weeks": null,
+      "lowPrice52Weeks": null,
+      "volumeWeightedAveragePrice": null,
+      "priceChangeAmount": 0,
+      "priceChangePercent": 0,
+      "afterHourPriceChangeAmount": 0,
+      "afterHourPriceChangePercent": 0,
+      "isTradingHour": false,
+      "marketSector": "mx",
+      "snapDateTime": "2026-12-18T22:40:58Z",
+      "delay": false,
+      "marketState": "Closed",
+      "peRatio": null,
+      "dividendYield": null,
+      "eps": null,
+      "sharesOutstanding": null,
+      "averageVolume20Days": null,
+      "averageVolume3Months": null,
+      "lastDividendAmount": null,
+      "lastExDividendDate": null,
+      "lastDividendPayDate": null,
+      "greeks": {
+        "delta": -0.233468,
+        "gamma": 0.207883,
+        "theta": -0.007632,
+        "vega": 0.00942,
+        "rho": -0.002196,
+        "impliedVolatility": 0.478738,
+        "inTheMoneyProbability": 0.25191064,
+        "inTheMoney": false
+      }
+    },
+    {
+      "securityUuid": "0c5b012e-165e-4c82-05e0-469c83650e81",
+      "symbol": "NXE15JAN27C14.50.MX",
+      "currency": "CAD",
+      "bidPrice": 0,
+      "bidSize": 0,
+      "askPrice": 0.13,
+      "askSize": 173,
+      "lastPrice": 0.36,
+      "quoteTime": "2026-12-18T20:55:04Z",
+      "lastTradeTime": "2026-10-23T15:34:56Z",
+      "lastTradeSize": null,
+      "tick": null,
+      "volume": null,
+      "openPrice": null,
+      "highPrice": null,
+      "lowPrice": null,
+      "highPrice52Weeks": null,
+      "lowPrice52Weeks": null,
+      "volumeWeightedAveragePrice": null,
+      "priceChangeAmount": 0,
+      "priceChangePercent": 0,
+      "afterHourPriceChangeAmount": 0,
+      "afterHourPriceChangePercent": 0,
+      "isTradingHour": false,
+      "marketSector": "mx",
+      "snapDateTime": "2026-12-18T22:40:58Z",
+      "delay": false,
+      "marketState": "Closed",
+      "peRatio": null,
+      "dividendYield": null,
+      "eps": null,
+      "sharesOutstanding": null,
+      "averageVolume20Days": null,
+      "averageVolume3Months": null,
+      "lastDividendAmount": null,
+      "lastExDividendDate": null,
+      "lastDividendPayDate": null,
+      "greeks": {
+        "delta": 0.120359,
+        "gamma": 0.083427,
+        "theta": -0.008366,
+        "vega": 0.006167,
+        "rho": 0.00094,
+        "impliedVolatility": 0.780999,
+        "inTheMoneyProbability": 0.01506046,
+        "inTheMoney": false
+      }
+    }
+  ],
+  "activities": [
+    {
+      "transactionId": "2d1087a4-8614-419d-937c-06ee588ceb7b",
+      "transactionType": "Other",
+      "description": "Securities lending int payment as of November Symbol-NXE",
+      "amount": 0.02,
+      "currency": "CAD",
+      "quantity": 0,
+      "price": 0,
+      "commission": 0,
+      "tradeDate": "2026-12-07",
+      "action": "LFJ",
+      "settlementDate": "2026-12-07",
+      "gross": {
+        "currencyCode": "CAD",
+        "amount": 0
+      }
+    }
+  ],
+  "benchmark": {
+    "symbol": "VFV.TO",
+    "series": [
+      {
+        "date": "2026-05-10",
+        "level": 180.84
+      },
+      {
+        "date": "2026-05-17",
+        "level": 183.2
+      },
+      {
+        "date": "2026-05-24",
+        "level": 185.61
+      },
+      {
+        "date": "2026-05-31",
+        "level": 182.9
+      },
+      {
+        "date": "2026-06-07",
+        "level": 184.62
+      },
+      {
+        "date": "2026-06-14",
+        "level": 188.36
+      },
+      {
+        "date": "2026-06-21",
+        "level": 184.37
+      },
+      {
+        "date": "2026-06-28",
+        "level": 189.34
+      },
+      {
+        "date": "2026-07-05",
+        "level": 190.09
+      },
+      {
+        "date": "2026-07-12",
+        "level": 185.25
+      },
+      {
+        "date": "2026-07-19",
+        "level": 185.28
+      },
+      {
+        "date": "2026-07-26",
+        "level": 186.3
+      },
+      {
+        "date": "2026-08-02",
+        "level": 191.82
+      },
+      {
+        "date": "2026-08-09",
+        "level": 191.7
+      },
+      {
+        "date": "2026-08-16",
+        "level": 187.6
+      },
+      {
+        "date": "2026-08-23",
+        "level": 190.38
+      },
+      {
+        "date": "2026-08-30",
+        "level": 189.54
+      },
+      {
+        "date": "2026-09-06",
+        "level": 188.52
+      },
+      {
+        "date": "2026-09-13",
+        "level": 190.07
+      },
+      {
+        "date": "2026-09-20",
+        "level": 194.55
+      },
+      {
+        "date": "2026-09-27",
+        "level": 195.08
+      },
+      {
+        "date": "2026-10-04",
+        "level": 197.56
+      },
+      {
+        "date": "2026-10-11",
+        "level": 192.1
+      },
+      {
+        "date": "2026-10-18",
+        "level": 189.36
+      },
+      {
+        "date": "2026-10-25",
+        "level": 187.84
+      },
+      {
+        "date": "2026-11-01",
+        "level": 184.9
+      },
+      {
+        "date": "2026-11-08",
+        "level": 191.4
+      },
+      {
+        "date": "2026-11-15",
+        "level": 176.29
+      },
+      {
+        "date": "2026-11-22",
+        "level": 185.3
+      },
+      {
+        "date": "2026-11-29",
+        "level": 184.28
+      },
+      {
+        "date": "2026-12-06",
+        "level": 180.42
+      },
+      {
+        "date": "2026-12-13",
+        "level": 184.65
+      }
+    ]
+  }
+}
