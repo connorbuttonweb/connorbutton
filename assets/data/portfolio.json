@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-17T22:44:04.965Z",
-  "as_of": "2026-12-17",
+  "generated_at": "2026-12-18T22:44:41.397Z",
+  "as_of": "2026-12-18",
   "base_currency": "CAD",
   "fx": {
-   "USDCAD": 1.4484
+   "USDCAD": 1.4441
   },
   "inception_date": "2026-05-14",
   "risk_free_rate": 0.029,
@@ -23,9 +23,9 @@
    "id": "main",
    "type": "Registered",
    "label": "Connor's Account",
-   "cash": 2026.56,
+   "cash": 2026.49,
    "currency": "CAD",
-   "buying_power": 26.03
+   "buying_power": 25.97
   }
  ],
  "positions": [
@@ -37,10 +37,10 @@
    "currency": "CAD",
    "quantity": 240,
    "avg_cost": 32.6677,
-   "price": 32.6,
-   "prev_close": 31.94,
-   "market_value": 7824,
-   "open_pnl": -16.24,
+   "price": 33.41,
+   "prev_close": 32.6,
+   "market_value": 8018.4,
+   "open_pnl": 178.16,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -53,10 +53,10 @@
    "currency": "CAD",
    "quantity": 600,
    "avg_cost": 12.5967,
-   "price": 10.65,
-   "prev_close": 10.31,
-   "market_value": 6390,
-   "open_pnl": -1168,
+   "price": 10.9,
+   "prev_close": 10.65,
+   "market_value": 6540,
+   "open_pnl": -1018,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -69,10 +69,10 @@
    "currency": "CAD",
    "quantity": 300,
    "avg_cost": 22.4277,
-   "price": 19.62,
-   "prev_close": 19.22,
-   "market_value": 5886,
-   "open_pnl": -842.31,
+   "price": 19.57,
+   "prev_close": 19.62,
+   "market_value": 5871,
+   "open_pnl": -857.31,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -85,10 +85,10 @@
    "currency": "USD",
    "quantity": 44,
    "avg_cost": 18.1688,
-   "price": 12.95,
-   "prev_close": 12.05,
-   "market_value": 569.8,
-   "open_pnl": -229.63,
+   "price": 14.24,
+   "prev_close": 13.25,
+   "market_value": 626.56,
+   "open_pnl": -172.87,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -23274,6 +23274,11 @@
     "date": "2026-12-17",
     "value": 22953.11,
     "net_flow": 0
+   },
+   {
+    "date": "2026-12-18",
+    "value": 23361.96,
+    "net_flow": 0
    }
   ],
   "benchmarks": {
@@ -23404,7 +23409,7 @@
     },
     {
      "date": "2026-12-13",
-     "level": 179.25
+     "level": 184.65
     }
    ]
   }
