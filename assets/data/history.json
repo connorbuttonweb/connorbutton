@@ -2,8 +2,8 @@
  "meta": {
   "base_currency": "CAD",
   "first_snapshot": "2026-05-14",
-  "generated_at": "2026-12-19T02:09:36.884Z",
-  "as_of": "2026-12-18",
+  "generated_at": "2026-12-21T22:43:42.187Z",
+  "as_of": "2026-12-21",
   "price_source": "yahoo via market-proxy",
   "approximated": [
    "ENB29MAY26C77.00",
@@ -7604,6 +7604,54 @@
      "last_price": 0.51
     }
    }
+  },
+  {
+   "date": "2026-12-21",
+   "cash": 2026.46,
+   "positions": {
+    "FINN.TO": {
+     "qty": 240,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 33.55
+    },
+    "NXE.TO": {
+     "qty": 600,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 10.71
+    },
+    "ARIS.TO": {
+     "qty": 300,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 19.4
+    },
+    "IREN": {
+     "qty": 44,
+     "currency": "USD",
+     "multiplier": 1,
+     "last_price": 13.54
+    },
+    "NXE15JAN27C13.50.MX": {
+     "qty": 17,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.07
+    },
+    "NXE15JAN27C14.50.MX": {
+     "qty": 3,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.36
+    },
+    "NXE15JAN27P10.00.MX": {
+     "qty": -2,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.51
+    }
+   }
   }
  ],
  "flows": [
@@ -7799,7 +7847,7 @@
   },
   {
    "date": "2026-06-18",
-   "value": 28743.38,
+   "value": 28743.37,
    "net_flow": 0
   },
   {
@@ -7969,7 +8017,7 @@
   },
   {
    "date": "2026-08-07",
-   "value": 34985.94,
+   "value": 34985.95,
    "net_flow": 0
   },
   {
@@ -8009,7 +8057,7 @@
   },
   {
    "date": "2026-08-19",
-   "value": 34236.54,
+   "value": 34236.53,
    "net_flow": 0
   },
   {
@@ -8159,7 +8207,7 @@
   },
   {
    "date": "2026-10-01",
-   "value": 32260.34,
+   "value": 32260.35,
    "net_flow": 0
   },
   {
@@ -8434,7 +8482,12 @@
   },
   {
    "date": "2026-12-18",
-   "value": 23295.06,
+   "value": 23357.96,
+   "net_flow": 0
+  },
+  {
+   "date": "2026-12-21",
+   "value": 23179.05,
    "net_flow": 0
   }
  ],
@@ -9046,6 +9099,10 @@
   {
    "date": "2026-12-18",
    "level": 187.25
+  },
+  {
+   "date": "2026-12-21",
+   "level": 187.59
   }
  ],
  "hypothetical": [
@@ -9655,7 +9712,11 @@
   },
   {
    "date": "2026-12-18",
-   "value": 21267.32
+   "value": 21135.82
+  },
+  {
+   "date": "2026-12-21",
+   "value": 21144.14
   }
  ],
  "in_kind": [
