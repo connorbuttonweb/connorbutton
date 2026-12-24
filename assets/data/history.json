@@ -2,10 +2,11 @@
  "meta": {
   "base_currency": "CAD",
   "first_snapshot": "2026-05-14",
-  "generated_at": "2026-12-24T03:14:37.891Z",
-  "as_of": "2026-12-23",
+  "generated_at": "2026-12-24T22:44:02.176Z",
+  "as_of": "2026-12-24",
   "price_source": "yahoo via market-proxy",
   "approximated": [
+   "BEPC.TO",
    "ENB29MAY26C77.00",
    "ZEB05JUN26C70.00",
    "ZEB05JUN26C69.50",
@@ -21,6 +22,7 @@
    "ZEB18SEP26C75.50.MX",
    "AGI15JAN27C34.00",
    "PXT21AUG26C24.00.MX",
+   "BEPC",
    "SPCX15JAN27C200.00",
    "DLR.U.TO",
    "SPY18AUG26P769.00",
@@ -7748,6 +7750,54 @@
      "last_price": 0.3
     }
    }
+  },
+  {
+   "date": "2026-12-24",
+   "cash": 2026.38,
+   "positions": {
+    "FINN.TO": {
+     "qty": 240,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 33.88
+    },
+    "NXE.TO": {
+     "qty": 600,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 10.64
+    },
+    "ARIS.TO": {
+     "qty": 300,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 19.28
+    },
+    "IREN": {
+     "qty": 44,
+     "currency": "USD",
+     "multiplier": 1,
+     "last_price": 13.66
+    },
+    "NXE15JAN27C13.50.MX": {
+     "qty": 17,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.07
+    },
+    "NXE15JAN27C14.50.MX": {
+     "qty": 3,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.36
+    },
+    "NXE15JAN27P10.00.MX": {
+     "qty": -2,
+     "currency": "CAD",
+     "multiplier": 1,
+     "last_price": 0.3
+    }
+   }
   }
  ],
  "flows": [
@@ -7823,357 +7873,357 @@
  "daily": [
   {
    "date": "2026-05-14",
-   "value": 10738.29,
+   "value": 10749.89,
    "net_flow": 10953.74
   },
   {
    "date": "2026-05-15",
-   "value": 10834.7,
+   "value": 10846.25,
    "net_flow": 200
   },
   {
    "date": "2026-05-19",
-   "value": 10834.32,
+   "value": 10848.96,
    "net_flow": 0
   },
   {
    "date": "2026-05-20",
-   "value": 10947.94,
+   "value": 10952.43,
    "net_flow": 0
   },
   {
    "date": "2026-05-21",
-   "value": 11032.61,
+   "value": 11025.89,
    "net_flow": 0
   },
   {
    "date": "2026-05-22",
-   "value": 11380.5,
+   "value": 11392.47,
    "net_flow": 0
   },
   {
    "date": "2026-05-25",
-   "value": 11514.26,
+   "value": 11526.25,
    "net_flow": 0
   },
   {
    "date": "2026-05-26",
-   "value": 11439.52,
+   "value": 11431.29,
    "net_flow": 0
   },
   {
    "date": "2026-05-27",
-   "value": 11419.86,
+   "value": 11409.8,
    "net_flow": 0
   },
   {
    "date": "2026-05-28",
-   "value": 11413.41,
+   "value": 11426.1,
    "net_flow": 0
   },
   {
    "date": "2026-05-29",
-   "value": 12364.72,
+   "value": 12377.62,
    "net_flow": 1000
   },
   {
    "date": "2026-06-01",
-   "value": 12427.9,
+   "value": 12440.48,
    "net_flow": 0
   },
   {
    "date": "2026-06-02",
-   "value": 12619.78,
+   "value": 12638.83,
    "net_flow": 0
   },
   {
    "date": "2026-06-03",
-   "value": 12532.79,
+   "value": 12551.57,
    "net_flow": 0
   },
   {
    "date": "2026-06-04",
-   "value": 12629.52,
+   "value": 12648.4,
    "net_flow": 0
   },
   {
    "date": "2026-06-05",
-   "value": 13489.44,
+   "value": 13508.35,
    "net_flow": 1183.41
   },
   {
    "date": "2026-06-08",
-   "value": 25037.11,
+   "value": 25055.96,
    "net_flow": 11521.85
   },
   {
    "date": "2026-06-09",
-   "value": 24931.11,
+   "value": 24950.07,
    "net_flow": 0
   },
   {
    "date": "2026-06-10",
-   "value": 24570.17,
+   "value": 24588.43,
    "net_flow": 0
   },
   {
    "date": "2026-06-11",
-   "value": 25311.27,
+   "value": 25329.68,
    "net_flow": 0
   },
   {
    "date": "2026-06-12",
-   "value": 25603.28,
+   "value": 25621.12,
    "net_flow": 0
   },
   {
    "date": "2026-06-15",
-   "value": 28466.88,
+   "value": 28496.73,
    "net_flow": 2500
   },
   {
    "date": "2026-06-16",
-   "value": 28288.18,
+   "value": 28326.59,
    "net_flow": 0
   },
   {
    "date": "2026-06-17",
-   "value": 28396.66,
+   "value": 28426.3,
    "net_flow": 0
   },
   {
    "date": "2026-06-18",
-   "value": 28743.38,
+   "value": 28774.22,
    "net_flow": 0
   },
   {
    "date": "2026-06-19",
-   "value": 28824.87,
+   "value": 28853.76,
    "net_flow": 0
   },
   {
    "date": "2026-06-22",
-   "value": 29121.62,
+   "value": 29152.94,
    "net_flow": 400
   },
   {
    "date": "2026-06-23",
-   "value": 28706.11,
+   "value": 28740.01,
    "net_flow": 0
   },
   {
    "date": "2026-06-24",
-   "value": 28765.76,
+   "value": 28799.52,
    "net_flow": 230
   },
   {
    "date": "2026-06-25",
-   "value": 28985.15,
+   "value": 29018.77,
    "net_flow": 0
   },
   {
    "date": "2026-06-26",
-   "value": 28867.2,
+   "value": 28900.86,
    "net_flow": 0
   },
   {
    "date": "2026-06-29",
-   "value": 29453.31,
+   "value": 29486.63,
    "net_flow": 0
   },
   {
    "date": "2026-06-30",
-   "value": 29682.52,
+   "value": 29715.72,
    "net_flow": 0
   },
   {
    "date": "2026-07-02",
-   "value": 30538.48,
+   "value": 30571.07,
    "net_flow": 1200
   },
   {
    "date": "2026-07-03",
-   "value": 30671.82,
+   "value": 30704.32,
    "net_flow": 0
   },
   {
    "date": "2026-07-06",
-   "value": 31060.09,
+   "value": 31092.84,
    "net_flow": 0
   },
   {
    "date": "2026-07-07",
-   "value": 30834.44,
+   "value": 30866.12,
    "net_flow": 0
   },
   {
    "date": "2026-07-08",
-   "value": 30791.85,
+   "value": 30823.91,
    "net_flow": 0
   },
   {
    "date": "2026-07-09",
-   "value": 31029.68,
+   "value": 31075.2,
    "net_flow": 0
   },
   {
    "date": "2026-07-10",
-   "value": 31061.03,
+   "value": 31092.28,
    "net_flow": 0
   },
   {
    "date": "2026-07-13",
-   "value": 30764.55,
+   "value": 30795.04,
    "net_flow": 0
   },
   {
    "date": "2026-07-14",
-   "value": 30814.8,
+   "value": 30839.76,
    "net_flow": 0
   },
   {
    "date": "2026-07-15",
-   "value": 30879.79,
+   "value": 30893.41,
    "net_flow": 0
   },
   {
    "date": "2026-07-16",
-   "value": 32054.14,
+   "value": 32084.31,
    "net_flow": 1500
   },
   {
    "date": "2026-07-17",
-   "value": 31805.89,
+   "value": 31835.79,
    "net_flow": 0
   },
   {
    "date": "2026-07-20",
-   "value": 31746.84,
+   "value": 31759.33,
    "net_flow": 0
   },
   {
    "date": "2026-07-21",
-   "value": 32241.13,
+   "value": 32252.04,
    "net_flow": 0
   },
   {
    "date": "2026-07-22",
-   "value": 32255.17,
+   "value": 32322.25,
    "net_flow": 0
   },
   {
    "date": "2026-07-23",
-   "value": 32024.5,
+   "value": 32058.36,
    "net_flow": 0
   },
   {
    "date": "2026-07-24",
-   "value": 31932.1,
+   "value": 31961.91,
    "net_flow": 0
   },
   {
    "date": "2026-07-27",
-   "value": 31941.65,
+   "value": 32006.28,
    "net_flow": 0
   },
   {
    "date": "2026-07-28",
-   "value": 31783.27,
+   "value": 31850.26,
    "net_flow": 0
   },
   {
    "date": "2026-07-29",
-   "value": 31259.5,
+   "value": 31287.9,
    "net_flow": 0
   },
   {
    "date": "2026-07-30",
-   "value": 31978.16,
+   "value": 31999.81,
    "net_flow": 0
   },
   {
    "date": "2026-07-31",
-   "value": 33871.01,
+   "value": 33892.79,
    "net_flow": 1500
   },
   {
    "date": "2026-08-04",
-   "value": 34313.94,
+   "value": 34395.73,
    "net_flow": 0
   },
   {
    "date": "2026-08-05",
-   "value": 34178,
+   "value": 34298.13,
    "net_flow": 0
   },
   {
    "date": "2026-08-06",
-   "value": 34439.45,
+   "value": 34497.17,
    "net_flow": 0
   },
   {
    "date": "2026-08-07",
-   "value": 34985.94,
+   "value": 35007.99,
    "net_flow": 0
   },
   {
    "date": "2026-08-10",
-   "value": 34906.67,
+   "value": 34941.62,
    "net_flow": 0
   },
   {
    "date": "2026-08-11",
-   "value": 34844.41,
+   "value": 34872.63,
    "net_flow": 0
   },
   {
    "date": "2026-08-12",
-   "value": 35462.75,
+   "value": 35483.87,
    "net_flow": 0
   },
   {
    "date": "2026-08-13",
-   "value": 35325.81,
+   "value": 35354.92,
    "net_flow": 0
   },
   {
    "date": "2026-08-14",
-   "value": 35157.74,
+   "value": 35163.22,
    "net_flow": 0
   },
   {
    "date": "2026-08-17",
-   "value": 35086.32,
+   "value": 35114.69,
    "net_flow": 0
   },
   {
    "date": "2026-08-18",
-   "value": 34495.62,
+   "value": 34577.66,
    "net_flow": 0
   },
   {
    "date": "2026-08-19",
-   "value": 34236.54,
+   "value": 34299.85,
    "net_flow": 0
   },
   {
    "date": "2026-08-20",
-   "value": 36039.86,
+   "value": 36055.97,
    "net_flow": 2000
   },
   {
    "date": "2026-08-21",
-   "value": 32385.46,
+   "value": 32404.58,
    "net_flow": -3800
   },
   {
    "date": "2026-08-24",
-   "value": 32308.68,
+   "value": 32324.6,
    "net_flow": 0
   },
   {
    "date": "2026-08-25",
-   "value": 32534.6,
+   "value": 32550.76,
    "net_flow": 0
   },
   {
@@ -8183,27 +8233,27 @@
   },
   {
    "date": "2026-08-27",
-   "value": 32698.66,
+   "value": 32723.21,
    "net_flow": 0
   },
   {
    "date": "2026-08-28",
-   "value": 32474.03,
+   "value": 32498.1,
    "net_flow": 0
   },
   {
    "date": "2026-08-31",
-   "value": 32488.14,
+   "value": 32499.76,
    "net_flow": 0
   },
   {
    "date": "2026-09-01",
-   "value": 32266.53,
+   "value": 32277.96,
    "net_flow": 0
   },
   {
    "date": "2026-09-02",
-   "value": 32362.38,
+   "value": 32373.69,
    "net_flow": 0
   },
   {
@@ -8258,7 +8308,7 @@
   },
   {
    "date": "2026-09-18",
-   "value": 32360.95,
+   "value": 32360.94,
    "net_flow": 0
   },
   {
@@ -8303,7 +8353,7 @@
   },
   {
    "date": "2026-10-01",
-   "value": 32260.35,
+   "value": 32260.34,
    "net_flow": 0
   },
   {
@@ -8593,7 +8643,12 @@
   },
   {
    "date": "2026-12-23",
-   "value": 23038.78,
+   "value": 23058.34,
+   "net_flow": 0
+  },
+  {
+   "date": "2026-12-24",
+   "value": 23194.13,
    "net_flow": 0
   }
  ],
@@ -8640,7 +8695,7 @@
   },
   {
    "date": "2026-05-29",
-   "level": 184.8263
+   "level": 184.8264
   },
   {
    "date": "2026-06-01",
@@ -9217,6 +9272,10 @@
   {
    "date": "2026-12-23",
    "level": 188.26
+  },
+  {
+   "date": "2026-12-24",
+   "level": 189.4
   }
  ],
  "hypothetical": [
@@ -9838,7 +9897,11 @@
   },
   {
    "date": "2026-12-23",
-   "value": 21010.77
+   "value": 21030.33
+  },
+  {
+   "date": "2026-12-24",
+   "value": 21166.08
   }
  ],
  "in_kind": [

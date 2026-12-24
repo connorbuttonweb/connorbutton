@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-23T22:43:59.931Z",
-  "as_of": "2026-12-23",
+  "generated_at": "2026-12-24T22:44:01.273Z",
+  "as_of": "2026-12-24",
   "base_currency": "CAD",
   "fx": {
-   "USDCAD": 1.4347
+   "USDCAD": 1.4368
   },
   "inception_date": "2026-05-14",
   "risk_free_rate": 0.029,
@@ -23,9 +23,9 @@
    "id": "main",
    "type": "Registered",
    "label": "Connor's Account",
-   "cash": 2026.34,
+   "cash": 2026.38,
    "currency": "CAD",
-   "buying_power": 25.82
+   "buying_power": 25.85
   }
  ],
  "positions": [
@@ -37,10 +37,10 @@
    "currency": "CAD",
    "quantity": 240,
    "avg_cost": 32.6677,
-   "price": 33.55,
-   "prev_close": 33,
-   "market_value": 8052,
-   "open_pnl": 211.76,
+   "price": 33.88,
+   "prev_close": 33.55,
+   "market_value": 8131.2,
+   "open_pnl": 290.96,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -54,7 +54,7 @@
    "quantity": 600,
    "avg_cost": 12.5967,
    "price": 10.64,
-   "prev_close": 10.51,
+   "prev_close": 10.64,
    "market_value": 6384,
    "open_pnl": -1174,
    "sector": null,
@@ -69,10 +69,10 @@
    "currency": "CAD",
    "quantity": 300,
    "avg_cost": 22.4277,
-   "price": 19.32,
-   "prev_close": 19.05,
-   "market_value": 5796,
-   "open_pnl": -932.31,
+   "price": 19.28,
+   "prev_close": 19.32,
+   "market_value": 5784,
+   "open_pnl": -944.31,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -85,10 +85,10 @@
    "currency": "USD",
    "quantity": 44,
    "avg_cost": 18.1688,
-   "price": 12.73,
-   "prev_close": 12.42,
-   "market_value": 560.12,
-   "open_pnl": -239.31,
+   "price": 13.66,
+   "prev_close": 12.57,
+   "market_value": 601.04,
+   "open_pnl": -198.39,
    "sector": null,
    "geography": null,
    "market_cap_bucket": null
@@ -23294,13 +23294,18 @@
     "date": "2026-12-23",
     "value": 23063.61,
     "net_flow": 0
+   },
+   {
+    "date": "2026-12-24",
+    "value": 23190.82,
+    "net_flow": 0
    }
   ],
   "benchmarks": {
    "SPX": [
     {
-     "date": "2026-12-23",
-     "level": 188.26
+     "date": "2026-12-24",
+     "level": 189.4
     }
    ]
   }
