@@ -2,7 +2,7 @@
  "meta": {
   "base_currency": "CAD",
   "first_snapshot": "2026-05-14",
-  "generated_at": "2026-12-24T22:44:02.176Z",
+  "generated_at": "2026-12-25T03:05:51.732Z",
   "as_of": "2026-12-24",
   "price_source": "yahoo via market-proxy",
   "approximated": [
@@ -7993,7 +7993,7 @@
   },
   {
    "date": "2026-06-18",
-   "value": 28774.22,
+   "value": 28774.23,
    "net_flow": 0
   },
   {
@@ -8073,7 +8073,7 @@
   },
   {
    "date": "2026-07-13",
-   "value": 30795.04,
+   "value": 30795.05,
    "net_flow": 0
   },
   {
@@ -8203,7 +8203,7 @@
   },
   {
    "date": "2026-08-19",
-   "value": 34299.85,
+   "value": 34299.84,
    "net_flow": 0
   },
   {
@@ -8648,7 +8648,7 @@
   },
   {
    "date": "2026-12-24",
-   "value": 23194.13,
+   "value": 23195.82,
    "net_flow": 0
   }
  ],
@@ -9901,7 +9901,7 @@
   },
   {
    "date": "2026-12-24",
-   "value": 21166.08
+   "value": 21167.77
   }
  ],
  "in_kind": [
