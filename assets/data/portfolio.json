@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-31T22:43:49.569Z",
+  "generated_at": "2027-01-01T22:43:07.831Z",
   "as_of": "2026-12-31",
   "base_currency": "CAD",
   "fx": {
-   "USDCAD": 1.4427
+   "USDCAD": 1.4475
   },
   "inception_date": "2026-05-14",
   "risk_free_rate": 0.029,
@@ -23,9 +23,9 @@
    "id": "main",
    "type": "Registered",
    "label": "Connor's Account",
-   "cash": 2034.38,
+   "cash": 2023.86,
    "currency": "CAD",
-   "buying_power": 14.93
+   "buying_power": 23.39
   }
  ],
  "positions": [
@@ -38,7 +38,7 @@
    "quantity": 190,
    "avg_cost": 32.5838,
    "price": 33.31,
-   "prev_close": 33.53,
+   "prev_close": 33.31,
    "market_value": 6328.9,
    "open_pnl": 137.98,
    "sector": null,
@@ -54,7 +54,7 @@
    "quantity": 300,
    "avg_cost": 22.4277,
    "price": 18.45,
-   "prev_close": 18.23,
+   "prev_close": 18.45,
    "market_value": 5535,
    "open_pnl": -1193.31,
    "sector": null,
@@ -70,7 +70,7 @@
    "quantity": 500,
    "avg_cost": 12.81,
    "price": 10.55,
-   "prev_close": 10.3,
+   "prev_close": 10.55,
    "market_value": 5275,
    "open_pnl": -1130,
    "sector": null,
@@ -18032,6 +18032,18 @@
  },
  "activities": [
   {
+   "uid": "t_49003d1a4b",
+   "date": "2026-12-31",
+   "type": "FX",
+   "account_id": "main",
+   "symbol": null,
+   "description": "CONVERSION - USD/CAD",
+   "amount": -598.11,
+   "currency": "USD",
+   "quantity": 0,
+   "price": 0
+  },
+  {
    "uid": "t_df4b015e04",
    "date": "2026-12-30",
    "type": "Withdrawal",
@@ -23344,7 +23356,7 @@
    },
    {
     "date": "2026-12-31",
-    "value": 19175.05,
+    "value": 19164.53,
     "net_flow": 0
    }
   ],
